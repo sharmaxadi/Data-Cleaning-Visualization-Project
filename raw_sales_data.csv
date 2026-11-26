@@ -1,0 +1,1236 @@
+OrderID,CustomerID,ProductName,Category,Quantity,Price,OrderDate,Region,PaymentMethod,CustomerAge,Rating
+ORD11021,CUST1090,Sneakers,Clothing,3,569.15,2024-07-20,NORTH,Cash on Delivery,26.0,4.0
+ORD10829,CUST1072,Cricket Bat,Sports,5,5078.95,2024-12-20,South,Credit Card,42.0,2.0
+ORD10189,CUST1165,T-Shirt,Clothing,3,2372.68,18/10/2024,South,UPI,45.0,5.0
+ORD10316,CUST1027,Mixer Grinder,Home & Kitchen,3,7666.14,2024-05-05,West,Cash on Delivery,52.0,
+ORD10563,CUST1283,Shampoo,Beauty,5,1986.96,2024-05-06,West,Credit Card,46.0,3.0
+ORD10445,CUST1146,Cricket Bat,Sports,4,986.75,2024-09-14,West,UPI,57.0,5.0
+ORD10216,CUST1201,Sneakers,Clothing,1,2052.91,2024-06-25,West,UPI,20.0,3.0
+ORD10594,CUST1244,Board Game,Toys,5,1812.2,2024-10-30,West,Net Banking,44.0,1.0
+ORD10724,CUST1177,Perfume,Beauty,3,1312.3,2024-01-28,Central,Cash on Delivery,33.0,4.0
+ORD10640,CUST1099,Wireless Earbuds,Electronics,4,43645.37,2024-09-12,West,Cash on Delivery,48.0,4.0
+ORD10034,CUST1202,Sunscreen,Beauty,4,1785.01,2024-02-23,East,Credit Card,28.0,4.0
+ORD10284,CUST1223,Perfume,Beauty,2,1657.54,2024-01-22,West,Cash on Delivery,64.0,4.0
+ORD11048,CUST1227,Shampoo,Beauty,3,2046.15,2024-03-18,Central,Cash on Delivery,24.0,2.0
+ORD10051,CUST1136,Dumbbell Set,Sports,2,3574.5,2024-09-26,West,UPI,38.0,3.0
+ORD10361,CUST1144,Remote Car,Toys,3,862.51,2024-10-15,East,Debit Card,45.0,2.0
+ORD10113,CUST1035,Sneakers,Clothing,5,913.98,2024-05-09,West,Net Banking,61.0,3.0
+ORD11061,CUST1054,Puzzle Set,Toys,4,2502.7,2024-01-20,South,Cash on Delivery,50.0,5.0
+ORD10666,CUST1220,Bluetooth Speaker,Electronics,4,58596.81,2024-08-05,East,UPI,53.0,5.0
+ORD10280,CUST1024,Building Blocks,Toys,3,579.29,2024-03-04,South,Cash on Delivery,59.0,5.0
+ORD10358,CUST1144,Jeans,Clothing,3,2003.91,2024-05-11,SOUTH,Net Banking,36.0,5.0
+ORD10262,CUST1055,Comic Book,Books,2,362.1,2024-05-28,East,Debit Card,57.0,5.0
+ORD10172,CUST1029,Board Game,Toys,2,2514.78,2024-10-11,Central,UPI,64.0,3.0
+ORD10702,CUST1085,Wireless Earbuds,Electronics,3,47554.14,2024-07-01,East, Credit Card  ,45.0,5.0
+ORD10389,CUST1154,Sunscreen,Beauty,1,680.72,2024-01-22,East,UPI,52.0,5.0
+ORD10385,CUST1000,Building Blocks,Toys,1,2382.22,2024-04-17,SOUTH,Credit Card,21.0,4.0
+ORD11196,CUST1294,Dumbbell Set,Sports,3,2092.14,2024-04-16,South,Cash on Delivery,63.0,4.0
+ORD10452,CUST1232,T-Shirt,Clothing,2,2455.55,2024-10-10,West,UPI,32.0,3.0
+ORD10569,CUST1220,Sunscreen,Beauty,3,1215.17,2024-10-11,North,Net Banking,29.0,4.0
+ORD10101,CUST1216,Lipstick,Beauty,2,1400.78,2024-05-05,Central,Cash on Delivery,33.0,5.0
+ORD10642,CUST1060,Action Figure,Toys,1,1822.7,11/04/2024,North,Credit Card,36.0,2.0
+ORD10493,CUST1047,Running Shoes,Sports,3,525.48,2024-09-12,South,Debit Card,150.0,4.0
+ORD10513,CUST1286,Puzzle Set,Toys,4,1912.64,2024-07-21,Central,Credit Card,34.0,5.0
+ORD11120,CUST1053,Jacket,Clothing,1,51168.88446152493,2024-09-18,East,UPI,60.0,4.0
+ORD11039,CUST1264,Sneakers,Clothing,4,1602.69,2024-08-21,South,Credit Card,47.0,3.0
+ORD11022,CUST1018,Jacket,Clothing,4,417.74,2024-08-09,NORTH,Net Banking,41.0,4.0
+ORD10703,CUST1244,Lipstick,Beauty,4,930.37,2024-12-22,NORTH,Credit Card,58.0,5.0
+ORD10680,CUST1156,Cycling Helmet,Sports,3,4123.01,2024-06-12,West,Cash on Delivery,35.0,1.0
+ORD10978,CUST1186,Jeans,Clothing,1,1545.31,2024-10-22,South,Credit Card,64.0,5.0
+ORD10817,CUST1063,Cycling Helmet,Sports,3,3908.49,2024-09-04,East,Net Banking,46.0,3.0
+ORD10626,CUST1143,Board Game,Toys,2,657.95,29/01/2024,East,,59.0,5.0
+ORD10656,CUST1227,Smartwatch,Electronics,4,1518341.2702865393,2024-03-14,West,UPI,63.0,4.0
+ORD11181,CUST1105,Cookbook,Books,1,228.25,2024-01-01,South,UPI,57.0,1.0
+ORD10785,CUST1286,Perfume,Beauty,3,561.12,2024-09-19,East,Net Banking,36.0,5.0
+ORD10063,CUST1095,Jacket,Clothing,3,3322.11,09/06/2024,Central,UPI,,4.0
+ORD11014,CUST1139,Building Blocks,Toys,2,2879.95,2024-12-23,North,Cash on Delivery,36.0,4.0
+ORD10619,CUST1018,Remote Car,Toys,4,1305.05,2024-11-01,West,UPI,21.0,5.0
+ORD11104,CUST1225,Dumbbell Set,Sports,3,1343.87,2024-02-26,South,Debit Card,26.0,
+ORD11063,CUST1201,Vacuum Cleaner,Home & Kitchen,2,3500.28,2024-06-16,South,Debit Card,,4.0
+ORD10027,CUST1195,Mixer Grinder,Home & Kitchen,2,7044.28,2024-07-10,East,Credit Card,,4.0
+ORD10522,CUST1270,Cycling Helmet,Sports,3,1378.09,2024-08-24,East,Net Banking,63.0,5.0
+ORD10964,CUST1159,T-Shirt,Clothing,2,2433.88,2024-03-31,Central,Cash on Delivery,38.0,3.0
+ORD10205,CUST1270,Vacuum Cleaner,Home & Kitchen,3,6524.85,2024-01-04,East,Debit Card,40.0,1.0
+ORD10308,CUST1258,Lipstick,Beauty,3,1186.7,2024-07-14,North,Debit Card,46.0,2.0
+ORD11042,CUST1092,Action Figure,Toys,3,708.42,2024-06-06,South,UPI,51.0,5.0
+ORD10379,CUST1171,Action Figure,Toys,5,2423.71,2024-11-17,East,UPI,24.0,4.0
+ORD10128,CUST1037,Self-Help Book,Books,4,650.51,2024-11-19,North,Credit Card,42.0,4.0
+ORD10995,CUST1039,Jacket,Clothing,3,1214.97,2024-10-12,Central,Debit Card,31.0,1.0
+ORD10474,CUST1212,Laptop,Electronics,4,48063.96,2024-10-06,West,Net Banking,28.0,2.0
+ORD10109,CUST1297,Building Blocks,Toys,4,207.24,27/04/2024,Central,Cash on Delivery,26.0,5.0
+ORD11070,CUST1015,Sunscreen,Beauty,5,1727.06,2024-02-02,East,UPI,53.0,5.0
+ORD10887,CUST1056,Comic Book,Books,5,774.17,2024-05-05,East,Debit Card,38.0,5.0
+ORD10110,CUST1120,Remote Car,Toys,5,2583.29,2024-06-15,South,Credit Card,35.0,5.0
+ORD10146,CUST1031,Mixer Grinder,Home & Kitchen,5,6102.66,2024-04-01,East,Net Banking,58.0,4.0
+ORD10649,CUST1115,Board Game,Toys,4,549.26,2024-05-30,South, Credit Card  ,62.0,5.0
+ORD10541,CUST1079,Board Game,Toys,2,1052.81,2024-12-03,South,Net Banking,48.0,5.0
+ORD10046,CUST1067,Yoga Mat,Sports,2,3361.51,2024-03-23,South,Credit Card,54.0,4.0
+ORD10151,CUST1024,Water Bottle,Home & Kitchen,3,7144.01,2024-05-13,EAST,Cash on Delivery,61.0,5.0
+ORD10065,CUST1279,Dress,Clothing,1,1859.78,2024-02-09,South,Net Banking,42.0,3.0
+ORD10289,CUST1143,Lipstick,Beauty,2,1777.03,2024-11-28,,Debit Card,64.0,2.0
+ORD10270,CUST1219,Board Game,Toys,2,276.3,2024-10-04,Central,Credit Card,,3.0
+ORD10798,CUST1182,Building Blocks,Toys,4,286.2,2024-09-02,South,UPI,64.0,4.0
+ORD10773,CUST1136,Dumbbell Set,Sports,2,5155.47,2024-01-03,Central,Net Banking,63.0,5.0
+ORD11162,CUST1033,Mixer Grinder,Home & Kitchen,2,2002.55,2024-09-21,South,UPI,47.0,
+ORD10228,CUST1038,Cookbook,Books,1,711.27,2024-10-11,Central,Net Banking,49.0,5.0
+ORD10734,CUST1076,Dress,Clothing,1,1669.18,2024-11-28,West,Debit Card,52.0,5.0
+ORD10788,CUST1197,Wireless Earbuds,Electronics,3,30123.47,2024-10-12,West,Cash on Delivery,61.0,5.0
+ORD10638,CUST1083,Biography,Books,1,404.4,2024-05-12,South,Debit Card,,5.0
+ORD10933,CUST1027,Puzzle Set,Toys,5,2941.57,2024-01-02,South,UPI,47.0,
+ORD11028,CUST1257,Face Cream,Beauty,4,1178.83,2024-02-10,West,Net Banking,40.0,4.0
+ORD10861,CUST1281,Shampoo,Beauty,3,2336.82,2024-09-24,East,Debit Card,55.0,5.0
+ORD11180,CUST1166,Cycling Helmet,Sports,2,3245.06,2024-10-23,North,UPI,59.0,5.0
+ORD10451,CUST1179,Water Bottle,Home & Kitchen,3,6971.98,2024-04-12,West,UPI,56.0,5.0
+ORD10326,CUST1185,Puzzle Set,Toys,3,756.17,2024-05-23,North,Cash on Delivery,32.0,5.0
+ORD10779,CUST1259,Running Shoes,Sports,5,1175.63,2024-10-07,,UPI,61.0,4.0
+ORD10426,CUST1104,Smartphone,Electronics,3,56037.61,2024-02-07,West,Debit Card,42.0,4.0
+ORD10705,CUST1288,Jacket,Clothing,2,2931.28,2024-01-31,WEST,Net Banking,29.0,2.0
+ORD10170,CUST1192,Fiction Novel,Books,4,439.41,2024-10-20,Central,Debit Card,29.0,4.0
+ORD10060,CUST1048,Cycling Helmet,Sports,1,4858.76,2024-10-12,East,Debit Card,18.0,5.0
+ORD10970,CUST1077,Lipstick,Beauty,2,2285.89,2024-10-12,North, Credit Card  ,37.0,4.0
+ORD11160,CUST1178,Laptop,Electronics,1,38549.64,2024-06-27,Central,Debit Card,23.0,4.0
+ORD10377,CUST1042,Bluetooth Speaker,Electronics,1,59221.23,2024-03-20,West,Cash on Delivery,55.0,3.0
+ORD11190,CUST1124,Remote Car,Toys,5,2389.78,2024-06-11,East,Credit Card,41.0,4.0
+ORD10770,CUST1297,Mixer Grinder,Home & Kitchen,2,5785.8,2024-07-21,North,Net Banking,59.0,4.0
+ORD10471,CUST1245,Water Bottle,Home & Kitchen,3,1539.09,2024-05-18,West,Cash on Delivery,48.0,5.0
+ORD10663,CUST1276,T-Shirt,Clothing,1,357.07,2024-03-12,Central,Debit Card,19.0,5.0
+ORD10760,CUST1027,Smartphone,Electronics,2,41718.87,2024-09-05,West,Net Banking,64.0,
+ORD10586,CUST1281,Smartwatch,Electronics,3,19832.01,2024-08-14,North,Debit Card,32.0,4.0
+ORD10631,CUST1193,Fiction Novel,Books,4,183.66,2024-07-01,North,Credit Card,41.0,4.0
+ORD11047,CUST1238,Cycling Helmet,Sports,2,4744.36,2024-12-27,North,UPI,41.0,4.0
+ORD10863,CUST1160,Biography,Books,5,729.4,2024-07-15,North,UPI,27.0,5.0
+ORD10264,CUST1082,Running Shoes,Sports,2,5142.35,2024-07-26,,Cash on Delivery,55.0,2.0
+ORD10484,CUST1027,Building Blocks,Toys,5,1413.1,2024-10-13,North, Credit Card  ,27.0,5.0
+ORD11179,CUST1043,Water Bottle,Home & Kitchen,3,964.36,2024-06-06,WEST,Debit Card,36.0,4.0
+ORD10696,CUST1256,Non-stick Pan,Home & Kitchen,1,7417.06,2024-09-23,Central,Cash on Delivery,56.0,3.0
+ORD10009,CUST1232,Cycling Helmet,Sports,3,1566.01,2024-06-08,North,Cash on Delivery,29.0,3.0
+ORD10141,CUST1030,Yoga Mat,Sports,4,625.21,2024-08-07,South,Debit Card,,5.0
+ORD10053,CUST1103,Remote Car,Toys,3,2660.16,2024-10-15,WEST,UPI,,5.0
+ORD10351,CUST1297,Non-stick Pan,Home & Kitchen,3,6532.09,2024-11-03,West,Net Banking,24.0,4.0
+ORD10336,CUST1099,Laptop,Electronics,2,-11317.15,2024-09-16,Central,Debit Card,44.0,4.0
+ORD11188,CUST1065,Water Bottle,Home & Kitchen,2,3728.34,2024-11-02,East,Debit Card,19.0,5.0
+ORD10523,CUST1246,Action Figure,Toys,1,949.77,2024-12-26,Central,UPI,44.0,4.0
+ORD10725,CUST1098,Wireless Earbuds,Electronics,4,48912.47,2024-11-17,North,Debit Card,26.0,4.0
+ORD10040,CUST1225,Vacuum Cleaner,Home & Kitchen,2,3612.3,2024-01-30,South,UPI,34.0,5.0
+ORD10207,CUST1037,Perfume,Beauty,3,914.44,2024-07-24,NORTH,UPI,64.0,5.0
+ORD10662,CUST1037,Smartwatch,Electronics,5,43708.44,2024-08-15,South,Net Banking,30.0,4.0
+ORD10602,CUST1044,Water Bottle,Home & Kitchen,1,4783.98,2024-03-22,North,UPI,30.0,5.0
+ORD10587,CUST1206,Perfume,Beauty,5,2286.7,2024-03-26,South,UPI,34.0,4.0
+ORD10606,CUST1258,Fiction Novel,Books,4,668.14,2024-02-29,Central,Credit Card,38.0,5.0
+ORD10083,CUST1187,Remote Car,Toys,5,1971.34,2024-08-09,Central,Net Banking,39.0,5.0
+ORD10999,CUST1076,Building Blocks,Toys,3,1748.91,2024-12-10,South,Cash on Delivery,20.0,5.0
+ORD10872,CUST1242,Jacket,Clothing,1,708.78,2024-12-03,North,UPI,34.0,4.0
+ORD10881,CUST1120,Water Bottle,Home & Kitchen,5,6944.77,2024-01-12,North,Debit Card,28.0,5.0
+ORD10837,CUST1083,Sneakers,Clothing,2,3416.59,2024-06-29,Central,Net Banking,35.0,4.0
+ORD10098,CUST1163,Smartwatch,Electronics,5,15366.13,2024-12-26,,,37.0,4.0
+ORD10562,CUST1016,Dumbbell Set,Sports,4,2487.61,2024-08-28,North,UPI,52.0,4.0
+ORD10671,CUST1137,Yoga Mat,Sports,1,1433.32,2024-02-18,South,Net Banking,46.0,5.0
+ORD11043,CUST1139,Running Shoes,Sports,5,2274.48,2024-07-08,North,Credit Card,57.0,5.0
+ORD10930,CUST1138,Dumbbell Set,Sports,3,1752.13,2024-05-16,North,UPI,54.0,4.0
+ORD10761,CUST1023,Dumbbell Set,Sports,2,4462.39,11/03/2024,South,Credit Card,39.0,
+ORD10551,CUST1208,Puzzle Set,Toys,3,1974.78,2024-03-30,East, UPI  ,45.0,4.0
+ORD10641,CUST1272,Dumbbell Set,Sports,3,3016.44,2024-09-29,Central,Cash on Delivery,,5.0
+ORD10660,CUST1231,Face Cream,Beauty,4,719.16,04/08/2024,West,Net Banking,32.0,4.0
+ORD10457,CUST1209,Bluetooth Speaker,Electronics,1,17194.8,2024-05-12,North,Debit Card,46.0,4.0
+ORD10758,CUST1184,Vacuum Cleaner,Home & Kitchen,4,1547.76,2024-09-27,South,Credit Card,39.0,4.0
+ORD10722,CUST1026,Biography,Books,2,765.84,2024-08-17,North,Cash on Delivery,24.0,3.0
+ORD10252,CUST1191,Sunscreen,Beauty,2,343.34,2024-11-08,South,Net Banking,51.0,4.0
+ORD10054,CUST1288,Wireless Earbuds,Electronics,4,34838.55,2024-08-03,West,Net Banking,25.0,3.0
+ORD10945,CUST1188,Yoga Mat,Sports,3,2233.29,2024-09-02,East,,25.0,4.0
+ORD10862,CUST1114,Lipstick,Beauty,3,1727.11,2024-07-27,North,Debit Card,41.0,2.0
+ORD10564,CUST1234,Smartwatch,Electronics,3,32943.38,2024-08-31,North,Cash on Delivery,48.0,3.0
+ORD10179,CUST1203,Sneakers,Clothing,2,2645.76,2024-11-22,EAST, Credit Card  ,53.0,5.0
+ORD10412,CUST1091,Building Blocks,Toys,4,658.44,05/05/2024,East,Debit Card,29.0,5.0
+ORD10097,CUST1040,Sneakers,Clothing,4,2197.34,2024-01-28,SOUTH,UPI,54.0,1.0
+ORD10912,CUST1134,Yoga Mat,Sports,1,3794.32,2024-09-02,South,Net Banking,47.0,5.0
+ORD11135,CUST1175,Fiction Novel,Books,2,172.07,2024-06-04,EAST,Net Banking,,4.0
+ORD10866,CUST1082,Water Bottle,Home & Kitchen,5,5126.83,2024-05-02,West,Debit Card,62.0,2.0
+ORD10585,CUST1034,Bed Sheet Set,Home & Kitchen,1,5379.78,2024-09-22,West,Net Banking,46.0,4.0
+ORD10556,CUST1283,Laptop,Electronics,1,15164.46,2024-12-22,,Cash on Delivery,47.0,4.0
+ORD11195,CUST1232,Sneakers,Clothing,5,2871.42,28/02/2024,West,UPI,20.0,2.0
+ORD10012,CUST1251,Vacuum Cleaner,Home & Kitchen,3,6514.11,2024-02-08,South,Credit Card,28.0,4.0
+ORD10733,CUST1297,Perfume,Beauty,3,2100.93,2024-12-13,South,Debit Card,32.0,4.0
+ORD11198,CUST1064,Laptop,Electronics,1,39610.36,16/07/2024,East, Cash on Delivery  ,23.0,5.0
+ORD10736,CUST1047,Bluetooth Speaker,Electronics,1,24278.03,2024-11-04,North,Credit Card,55.0,3.0
+ORD10525,CUST1136,Sunscreen,Beauty,5,1142.97,2024-12-02,East,Cash on Delivery,30.0,4.0
+ORD11127,CUST1147,Non-stick Pan,Home & Kitchen,5,1589.43,2024-01-25,East,Cash on Delivery,35.0,4.0
+ORD10013,CUST1150,Smartphone,Electronics,2,16589.59,2024-05-19,CENTRAL,Net Banking,49.0,5.0
+ORD10922,CUST1120,Smartphone,Electronics,2,47499.11,2024-08-06,West,UPI,60.0,2.0
+ORD10899,CUST1158,Non-stick Pan,Home & Kitchen,5,4062.68,2024-02-02,East,UPI,55.0,
+ORD11150,CUST1231,Running Shoes,Sports,4,1206.44,2024-12-12,East,Debit Card,48.0,5.0
+ORD11088,CUST1015,Vacuum Cleaner,Home & Kitchen,3,6111.2,2024-10-08,East, Cash on Delivery  ,64.0,4.0
+ORD10020,CUST1287,Jeans,Clothing,3,2036.46,2024-02-23,East,Cash on Delivery,54.0,4.0
+ORD10204,CUST1108,Jacket,Clothing,4,3192.02,2024-08-29,West,Net Banking,46.0,3.0
+ORD10418,CUST1132,Smartphone,Electronics,5,3206.44,2024-06-02,North,,55.0,4.0
+ORD11159,CUST1014,Perfume,Beauty,1,1871.29,2024-07-14,North,Net Banking,57.0,4.0
+ORD10889,CUST1118,Cycling Helmet,Sports,2,3534.95,2024-04-06,South,UPI,46.0,3.0
+ORD10318,CUST1102,Bluetooth Speaker,Electronics,3,34861.79,2024-05-13,East,Credit Card,62.0,4.0
+ORD10893,CUST1279,Non-stick Pan,Home & Kitchen,3,4227.45,2024-07-01,West,Credit Card,64.0,4.0
+ORD10572,CUST1147,Puzzle Set,Toys,2,2457.07,2024-12-29,South,UPI,59.0,5.0
+ORD10517,CUST1069,Bed Sheet Set,Home & Kitchen,1,6485.95,2024-11-20,South,Cash on Delivery,49.0,5.0
+ORD10720,CUST1287,Smartwatch,Electronics,4,29978.21,2024-07-28,West,Debit Card,25.0,5.0
+ORD10272,CUST1282,Comic Book,Books,5,850.31,2024-01-26,Central,Debit Card,37.0,3.0
+ORD10369,CUST1181,Perfume,Beauty,4,1740.05,2024-02-11,West,Net Banking,50.0,3.0
+ORD10017,CUST1219,Smartwatch,Electronics,5,17854.28,2024-07-06,North,Cash on Delivery,38.0,3.0
+ORD10636,CUST1060,Wireless Earbuds,Electronics,4,27461.34,2024-09-06,North,Cash on Delivery,60.0,4.0
+ORD11138,CUST1229,Jeans,Clothing,4,461.33,2024-11-05,South,Cash on Delivery,45.0,2.0
+ORD10228,CUST1038,Cookbook,Books,1,711.27,2024-10-11,Central,Net Banking,49.0,5.0
+ORD10681,CUST1105,Self-Help Book,Books,4,628.12,2024-04-03,South,Net Banking,38.0,5.0
+ORD10220,CUST1072,Smartphone,Electronics,5,37609.07,2024-08-31,East,Net Banking,42.0,4.0
+ORD10115,CUST1207,Fiction Novel,Books,2,-648.68,2024-08-24,West,UPI,57.0,1.0
+ORD10665,CUST1081,Sneakers,Clothing,3,3315.36,2024-04-21,North,UPI,44.0,5.0
+ORD10590,CUST1092,Self-Help Book,Books,1,606.6,2024-05-14,East,Debit Card,28.0,2.0
+ORD10253,CUST1175,Fiction Novel,Books,2,553.52,2024-02-09,West,Debit Card,44.0,4.0
+ORD10334,CUST1208,Non-stick Pan,Home & Kitchen,5,3438.14,2024-05-01,North,UPI,34.0,3.0
+ORD11037,CUST1076,Bluetooth Speaker,Electronics,4,24891.73,2024-07-09,North,UPI,30.0,4.0
+ORD10397,CUST1125,Jeans,Clothing,4,2940.11,2024-06-12,Central,Credit Card,64.0,5.0
+ORD10140,CUST1048,Biography,Books,5,695.95,2024-11-08,West,Credit Card,63.0,4.0
+ORD10903,CUST1076,Fiction Novel,Books,5,445.95,2024-06-09,West,Debit Card,52.0,5.0
+ORD11023,CUST1084,Remote Car,Toys,4,1242.91,2024-08-05,West,UPI,36.0,5.0
+ORD10796,CUST1112,Dress,Clothing,5,771.53,2024-10-25,West,Debit Card,36.0,5.0
+ORD10420,CUST1088,Non-stick Pan,Home & Kitchen,5,2558.69,2024-07-04,South,UPI,55.0,4.0
+ORD11102,CUST1066,Smartphone,Electronics,2,2156.42,2024-09-30,North,Credit Card,48.0,5.0
+ORD10855,CUST1197,Smartwatch,Electronics,1,55145.77,2024-12-06,Central,Cash on Delivery,40.0,3.0
+ORD10409,CUST1001,Vacuum Cleaner,Home & Kitchen,3,6573.44,2024-12-02,South,Debit Card,49.0,5.0
+ORD11089,CUST1132,Running Shoes,Sports,2,720.82,2024-01-20,East,UPI,51.0,4.0
+ORD10498,CUST1209,Vacuum Cleaner,Home & Kitchen,1,6602.55,2024-03-23,North,Net Banking,32.0,4.0
+ORD10374,CUST1185,Running Shoes,Sports,5,2589.67,2024-02-14,South,Cash on Delivery,53.0,5.0
+ORD10108,CUST1156,Cricket Bat,Sports,4,4382.06,2024-09-19,West,Debit Card,56.0,4.0
+ORD10857,CUST1192,Puzzle Set,Toys,2,2887.54,2024-03-02,South,Debit Card,26.0,3.0
+ORD10637,CUST1062,Dumbbell Set,Sports,2,2518.82,2024-01-22,Central,UPI,39.0,
+ORD11017,CUST1076,Vacuum Cleaner,Home & Kitchen,3,3518.24,2024-11-27,West,Cash on Delivery,27.0,3.0
+ORD10099,CUST1063,Yoga Mat,Sports,4,3341.02,2024-07-25,West,UPI,37.0,3.0
+ORD11115,CUST1268,Biography,Books,3,811.17,2024-09-26,West,Cash on Delivery,53.0,5.0
+ORD10263,CUST1272,Cricket Bat,Sports,3,3717.88,2024-06-12,South,Net Banking,49.0,4.0
+ORD10731,CUST1035,Cricket Bat,Sports,3,4787.76,2024-10-06,Central,Cash on Delivery,59.0,5.0
+ORD10882,CUST1041,Face Cream,Beauty,2,1240.0,2024-04-14,West,Cash on Delivery,37.0,2.0
+ORD10595,CUST1030,Sneakers,Clothing,4,613.79,2024-05-07,EAST,UPI,58.0,4.0
+ORD10407,CUST1127,Mixer Grinder,Home & Kitchen,3,1738.03,2024-06-17,South,Debit Card,38.0,3.0
+ORD10283,CUST1070,Self-Help Book,Books,5,670.35,2024-01-21,Central,UPI,46.0,3.0
+ORD10657,CUST1226,Shampoo,Beauty,4,1551.81,2024-10-17,East, Net Banking  ,61.0,2.0
+ORD10396,CUST1020,Jacket,Clothing,2,2929.89,2024-10-07,East,Cash on Delivery,20.0,3.0
+ORD10455,CUST1203,Smartphone,Electronics,3,20777.53,2024-05-24,East,Net Banking,46.0,5.0
+ORD10544,CUST1196,Jacket,Clothing,3,1345.19,2024-04-07,Central,Net Banking,39.0,5.0
+ORD11082,CUST1204,Cookbook,Books,3,231.42,2024-05-01,SOUTH,UPI,22.0,
+ORD10467,CUST1117,Comic Book,Books,5,277.07,2024-08-25,West,Net Banking,45.0,5.0
+ORD10633,CUST1174,Water Bottle,Home & Kitchen,2,1077.53,2024-04-22,Central,,42.0,
+ORD10325,CUST1150,Board Game,Toys,5,566.01,2024-05-09,North,Net Banking,56.0,5.0
+ORD10023,CUST1277,Board Game,Toys,5,328.81,2024-04-03,West,,29.0,1.0
+ORD10673,CUST1251,Comic Book,Books,2,600.99,2024-01-14,West,Credit Card,53.0,5.0
+ORD10658,CUST1032,Vacuum Cleaner,Home & Kitchen,5,7433.46,2024-12-27,East, UPI  ,37.0,5.0
+ORD10239,CUST1221,Bed Sheet Set,Home & Kitchen,5,1689.23,2024-07-25,West,Cash on Delivery,54.0,5.0
+ORD10767,CUST1263,Vacuum Cleaner,Home & Kitchen,5,6688.73,2024-07-20,South,Cash on Delivery,46.0,4.0
+ORD10688,CUST1052,Board Game,Toys,5,2845.85,2024-09-08,South, UPI  ,19.0,3.0
+ORD10186,CUST1099,Running Shoes,Sports,2,2450.71,2024-08-05,Central,Credit Card,44.0,5.0
+ORD11049,CUST1075,Lipstick,Beauty,2,749.52,2024-10-26,EAST,UPI,62.0,4.0
+ORD10667,CUST1245,Bluetooth Speaker,Electronics,3,8074.4,2024-12-29,South,Credit Card,59.0,4.0
+ORD10954,CUST1001,Biography,Books,4,759.3,2024-02-05,South,Credit Card,35.0,5.0
+ORD10305,CUST1186,Bed Sheet Set,Home & Kitchen,4,2689.16,2024-03-06,West,Cash on Delivery,47.0,4.0
+ORD10123,CUST1085,Cycling Helmet,Sports,5,409.4,2024-03-05,Central,Net Banking,,3.0
+ORD11118,CUST1009,T-Shirt,Clothing,3,1554.06,2024-06-01,South,Debit Card,41.0,5.0
+ORD10818,CUST1100,Building Blocks,Toys,4,865.56,2024-10-10,North,Credit Card,45.0,5.0
+ORD11174,CUST1115,Smartphone,Electronics,2,15879.53,2024-12-22,West,UPI,63.0,4.0
+ORD11111,CUST1002,Board Game,Toys,3,906.33,2024-10-23,North,Net Banking,59.0,4.0
+ORD10936,CUST1198,Bed Sheet Set,Home & Kitchen,5,4299.92,2024-07-19,West,Debit Card,57.0,5.0
+ORD10617,CUST1185,Cricket Bat,Sports,4,3030.13,2024-07-12,East,UPI,23.0,1.0
+ORD10792,CUST1245,Building Blocks,Toys,4,2256.51,2024-05-21,East,UPI,41.0,5.0
+ORD11186,CUST1080,Face Cream,Beauty,4,2391.36,2024-02-23,North,Credit Card,35.0,5.0
+ORD10231,CUST1140,Jacket,Clothing,1,2004.01,2024-10-08,North,Net Banking,22.0,5.0
+ORD10147,CUST1065,Dumbbell Set,Sports,1,2527.15,2024-06-26,East,UPI,22.0,5.0
+ORD10950,CUST1123,Comic Book,Books,5,298.24,2024-06-24,NORTH,Debit Card,58.0,5.0
+ORD10167,CUST1038,Face Cream,Beauty,4,2479.47,2024-09-24,East,UPI,18.0,2.0
+ORD10224,CUST1055,Fiction Novel,Books,3,470.7,2024-02-06,West,Debit Card,51.0,4.0
+ORD11164,CUST1120,Self-Help Book,Books,2,365.68,2024-11-21,East,Cash on Delivery,0.0,5.0
+ORD10070,CUST1130,Laptop,Electronics,2,48265.83,2024-01-17,South,Credit Card,64.0,2.0
+ORD10528,CUST1044,Smartphone,Electronics,4,31693.89,2024-11-15,Central,Cash on Delivery,45.0,4.0
+ORD10860,CUST1205,Bed Sheet Set,Home & Kitchen,3,7948.41,2024-11-18,South,Cash on Delivery,26.0,4.0
+ORD10171,CUST1112,Action Figure,Toys,5,784.82,2024-12-28,East,Debit Card,,5.0
+ORD10306,CUST1254,Sneakers,Clothing,5,3100.43,2024-04-10,South,Net Banking,47.0,
+ORD10168,CUST1212,Remote Car,Toys,1,1330.91,2024-03-13,Central,Debit Card,47.0,4.0
+ORD10237,CUST1264,Action Figure,Toys,4,2587.24,2024-09-01,South,Cash on Delivery,,4.0
+ORD10283,CUST1070,Self-Help Book,Books,5,670.35,2024-01-21,Central,UPI,46.0,3.0
+ORD10399,CUST1148,Puzzle Set,Toys,2,880.9,2024-04-26,Central,,38.0,5.0
+ORD10473,CUST1049,Building Blocks,Toys,2,903.34,03/04/2024,South,Net Banking,28.0,4.0
+ORD10125,CUST1041,Bluetooth Speaker,Electronics,5,57439.0,2024-04-06,South,Debit Card,57.0,4.0
+ORD10901,CUST1020,Smartwatch,Electronics,1,43679.73,2024-05-29,North,Net Banking,26.0,2.0
+ORD10712,CUST1198,Bluetooth Speaker,Electronics,4,29000.61,2024-06-30,,UPI,52.0,4.0
+ORD10164,CUST1191,Board Game,Toys,3,2670.32,2024-04-18,West,Net Banking,50.0,5.0
+ORD10503,CUST1269,Dress,Clothing,5,2223.06,2024-01-23,West, Net Banking  ,59.0,5.0
+ORD10652,CUST1182,Non-stick Pan,Home & Kitchen,2,7522.33,2024-04-11,East,Credit Card,54.0,4.0
+ORD10883,CUST1104,Dumbbell Set,Sports,1,2560.67,2024-07-08,West,UPI,23.0,4.0
+ORD10042,CUST1007,Puzzle Set,Toys,4,738.41,2024-10-03,Central,Debit Card,45.0,4.0
+ORD10793,CUST1062,Cookbook,Books,4,700.59,2024-11-25,South,Credit Card,33.0,4.0
+ORD10935,CUST1001,Comic Book,Books,1,471.49,2024-02-18,Central,Debit Card,18.0,4.0
+ORD10132,CUST1257,Comic Book,Books,5,263.01,2024-07-07,North,UPI,36.0,3.0
+ORD10581,CUST1190,Bluetooth Speaker,Electronics,3,55382.56,2024-06-27,West, UPI  ,27.0,5.0
+ORD10038,CUST1022,Shampoo,Beauty,5,740.89,2024-09-16,North,Credit Card,57.0,4.0
+ORD10285,CUST1037,Puzzle Set,Toys,4,2266.26,2024-06-13,South,Cash on Delivery,,5.0
+ORD10905,CUST1161,Bluetooth Speaker,Electronics,1,4522.24,12/11/2024,East,,23.0,4.0
+ORD10790,CUST1163,Jeans,Clothing,1,834.53,2024-12-22,,,42.0,2.0
+ORD10166,CUST1083,Action Figure,Toys,1,1213.38,2024-11-26,Central,,,5.0
+ORD10750,CUST1215,Yoga Mat,Sports,5,1858.97,2024-03-13,North,Credit Card,22.0,4.0
+ORD10071,CUST1080,Water Bottle,Home & Kitchen,5,2147.41,16/02/2024,South,Credit Card,40.0,4.0
+ORD10511,CUST1272,Dumbbell Set,Sports,4,1600.17,2024-07-16,South,UPI,44.0,4.0
+ORD11133,CUST1208,Comic Book,Books,3,303.34,2024-08-25,North,Net Banking,54.0,1.0
+ORD10983,CUST1134,Sunscreen,Beauty,5,2353.55,2024-02-01,West,UPI,34.0,5.0
+ORD11177,CUST1294,Lipstick,Beauty,2,1430.32,2024-11-16,West,,56.0,4.0
+ORD10278,CUST1021,Cookbook,Books,1,169.33,2024-08-12,South,Credit Card,58.0,3.0
+ORD10004,CUST1052,Self-Help Book,Books,2,273.95,2024-05-08,,UPI,34.0,5.0
+ORD10885,CUST1198,Dress,Clothing,5,2658.68,2024-11-10,South,Debit Card,53.0,3.0
+ORD10610,CUST1014,Dress,Clothing,2,2770.5,2024-12-28,East,Net Banking,59.0,4.0
+ORD10446,CUST1200,Non-stick Pan,Home & Kitchen,2,7700.58,2024-05-06,Central,UPI,49.0,5.0
+ORD11146,CUST1060,Jeans,Clothing,1,536.76,2024-02-17,South, UPI  ,61.0,4.0
+ORD11146,CUST1060,Jeans,Clothing,1,536.76,2024-02-17,South,UPI,61.0,4.0
+ORD10697,CUST1106,T-Shirt,Clothing,2,1648.41,2024-12-21,North,Net Banking,61.0,1.0
+ORD10531,CUST1281,Board Game,Toys,1,2890.0,26/05/2024,North,Credit Card,31.0,5.0
+ORD10992,CUST1207,Dumbbell Set,Sports,1,2500.95,2024-08-03,Central,Net Banking,43.0,4.0
+ORD10817,CUST1063,Cycling Helmet,Sports,3,3908.49,2024-09-04,East,Net Banking,46.0,3.0
+ORD11086,CUST1070,Building Blocks,Toys,2,723.14,2024-12-17,Central,Cash on Delivery,57.0,2.0
+ORD10094,CUST1220,Cycling Helmet,Sports,5,4399.45,2024-05-10,West,Debit Card,52.0,3.0
+ORD10095,CUST1212,Face Cream,Beauty,2,244.26,2024-04-05,North,Cash on Delivery,51.0,4.0
+ORD10777,CUST1131,Cricket Bat,Sports,5,3721.15,2024-11-19,North,Debit Card,30.0,2.0
+ORD10488,CUST1274,T-Shirt,Clothing,5,643.19,2024-02-25,North,UPI,48.0,2.0
+ORD10414,CUST1109,Dumbbell Set,Sports,180,1291.59,2024-02-24,East,Net Banking,20.0,4.0
+ORD11069,CUST1228,Laptop,Electronics,1,35628.31,2024-07-22,South,Debit Card,41.0,3.0
+ORD10058,CUST1153,Bluetooth Speaker,Electronics,1,8184.64,2024-05-07,East,UPI,61.0,5.0
+ORD10700,CUST1141,Mixer Grinder,Home & Kitchen,2,7665.44,2024-08-15,Central,Debit Card,38.0,5.0
+ORD10431,CUST1230,T-Shirt,Clothing,2,3290.53,2024-07-14,South,Debit Card,41.0,5.0
+ORD10372,CUST1068,Running Shoes,Sports,2,2579.9,2024-03-30,NORTH,Cash on Delivery,26.0,
+ORD10024,CUST1038,Sneakers,Clothing,4,1688.33,2024-09-06,East,,49.0,5.0
+ORD10972,CUST1143,Mixer Grinder,Home & Kitchen,5,7998.57,2024-02-21,North,Credit Card,59.0,5.0
+ORD10367,CUST1247,Jeans,Clothing,4,1263.09,2024-05-30,Central,Net Banking,62.0,3.0
+ORD10244,CUST1182,Lipstick,Beauty,4,2040.37,2024-01-14,East,UPI,35.0,4.0
+ORD10025,CUST1003,Comic Book,Books,2,441.13,27/06/2024,East,Net Banking,29.0,4.0
+ORD10222,CUST1068,Yoga Mat,Sports,3,4476.58,2024-10-30,South,Debit Card,55.0,4.0
+ORD10895,CUST1211,Comic Book,Books,4,372.2,2024-07-15,North,Net Banking,41.0,1.0
+ORD10105,CUST1212,Face Cream,Beauty,1,708.23,2024-04-11,South,UPI,52.0,
+ORD11095,CUST1037,Smartphone,Electronics,5,9561.47,2024-11-30,West,Cash on Delivery,18.0,
+ORD10130,CUST1152,T-Shirt,Clothing,3,1543.69,2024-04-22,Central, UPI  ,49.0,4.0
+ORD10153,CUST1074,Jeans,Clothing,1,2147.2,2024-09-28,South,Debit Card,52.0,5.0
+ORD10879,CUST1135,Comic Book,Books,2,159.29,2024-03-22,North,Net Banking,19.0,1.0
+ORD10990,CUST1220,Water Bottle,Home & Kitchen,5,545.88,2024-12-28,Central,Net Banking,18.0,5.0
+ORD10877,CUST1166,Running Shoes,Sports,4,763.92,2024-04-26,,Debit Card,20.0,5.0
+ORD11154,CUST1016,Running Shoes,Sports,1,4812.79,2024-09-20,South, Credit Card  ,,4.0
+ORD10075,CUST1265,Building Blocks,Toys,1,2587.9,2024-05-25,Central,Credit Card,18.0,5.0
+ORD10959,CUST1135,Board Game,Toys,5,1303.01,2024-07-28,,Net Banking,44.0,4.0
+ORD11079,CUST1255,Dumbbell Set,Sports,1,4357.21,2024-08-13,East,Debit Card,24.0,2.0
+ORD10363,CUST1228,Building Blocks,Toys,2,2677.46,2024-11-04,South,Cash on Delivery,28.0,5.0
+ORD10747,CUST1110,Puzzle Set,Toys,1,15419.83199651684,2024-11-05,East,Debit Card,34.0,4.0
+ORD11002,CUST1239,T-Shirt,Clothing,1,1224.25,2024-06-01,East,Credit Card,20.0,4.0
+ORD10729,CUST1160,Comic Book,Books,5,345.3,2024-08-20,North,UPI,62.0,4.0
+ORD10199,CUST1018,Smartphone,Electronics,2,58898.9,2024-09-03,Central,Debit Card,25.0,5.0
+ORD10876,CUST1217,Smartphone,Electronics,1,55905.39,2024-08-02,East, Debit Card  ,32.0,5.0
+ORD10134,CUST1065,Cookbook,Books,1,779.97,2024-04-30,South,Net Banking,37.0,4.0
+ORD10704,CUST1036,T-Shirt,Clothing,5,3214.55,2024-07-12,West,Net Banking,40.0,2.0
+ORD10259,CUST1245,Remote Car,Toys,2,2088.32,2024-04-03,Central,Credit Card,57.0,3.0
+ORD11031,CUST1268,Jacket,Clothing,4,2959.64,2024-02-01,North,Net Banking,18.0,4.0
+ORD10003,CUST1053,Dumbbell Set,Sports,2,2863.6,2024-09-27,West,Credit Card,57.0,5.0
+ORD10548,CUST1295,Bed Sheet Set,Home & Kitchen,1,1303.87,2024-12-30,South,Cash on Delivery,50.0,3.0
+ORD10210,CUST1125,Board Game,Toys,1,2598.3,2024-03-03,North, Cash on Delivery  ,64.0,4.0
+ORD10196,CUST1101,Smartwatch,Electronics,4,33020.56,2024-09-04,North,Debit Card,55.0,4.0
+ORD10603,CUST1087,Building Blocks,Toys,1,2869.3,2024-11-04,East,UPI,23.0,2.0
+ORD11062,CUST1259,Bluetooth Speaker,Electronics,4,28798.11,2024-09-21,Central,Cash on Delivery,61.0,5.0
+ORD10732,CUST1246,Smartphone,Electronics,3,13964.04,2024-08-23,CENTRAL,Credit Card,43.0,4.0
+ORD10026,CUST1042,Smartphone,Electronics,4,17526.73,2024-04-02,South,Debit Card,43.0,4.0
+ORD10324,CUST1116,Mixer Grinder,Home & Kitchen,3,6901.07,2024-11-03,South,Cash on Delivery,40.0,4.0
+ORD10794,CUST1139,Smartwatch,Electronics,1,11587.8,2024-07-22,East,Net Banking,38.0,5.0
+ORD11046,CUST1136,Dumbbell Set,Sports,1,2607.89,2024-03-23,South,Debit Card,59.0,5.0
+ORD11140,CUST1036,Dumbbell Set,Sports,5,4047.59,2024-03-17,Central,Net Banking,31.0,4.0
+ORD10350,CUST1107,Puzzle Set,Toys,1,2135.96,2024-06-22,West,Credit Card,35.0,5.0
+ORD10061,CUST1193,Remote Car,Toys,4,2309.09,2024-09-22,South,UPI,63.0,4.0
+ORD10355,CUST1182,Shampoo,Beauty,4,1361.84,2024-12-21,SOUTH,Cash on Delivery,47.0,4.0
+ORD11040,CUST1070,Dress,Clothing,1,1616.84,2024-05-29,North,Net Banking,,3.0
+ORD10771,CUST1260,Perfume,Beauty,1,1696.03,2024-08-30,West,UPI,19.0,5.0
+ORD10339,CUST1284,Dumbbell Set,Sports,5,5738.04,2024-11-23,North,Credit Card,41.0,4.0
+ORD11113,CUST1129,Wireless Earbuds,Electronics,3,13289.33,2024-04-04,Central,Credit Card,56.0,5.0
+ORD10768,CUST1237,Smartphone,Electronics,3,21336.63,2024-03-21,North,Net Banking,23.0,4.0
+ORD10648,CUST1226,Self-Help Book,Books,1,751.84,2024-05-03,South,Net Banking,,5.0
+ORD11169,CUST1201,Vacuum Cleaner,Home & Kitchen,3,6790.61,2024-12-15,Central,Cash on Delivery,,5.0
+ORD11165,CUST1186,Smartphone,Electronics,1,34142.55,2024-05-07,East,Credit Card,32.0,5.0
+ORD10430,CUST1028,Non-stick Pan,Home & Kitchen,5,6554.08,2024-10-02,East,Net Banking,56.0,4.0
+ORD10478,CUST1047,Laptop,Electronics,5,36091.12,2024-11-23,Central, Net Banking  ,50.0,5.0
+ORD10974,CUST1132,Sneakers,Clothing,3,1822.08,2024-12-01,East,Debit Card,31.0,5.0
+ORD10902,CUST1095,Non-stick Pan,Home & Kitchen,5,1485.88,2024-11-24,South,Debit Card,19.0,3.0
+ORD10008,CUST1133,Face Cream,Beauty,4,2255.81,2024-08-12,North,Credit Card,44.0,4.0
+ORD10506,CUST1157,Biography,Books,5,831.06,2024-12-27,Central,Cash on Delivery,40.0,5.0
+ORD10618,CUST1242,Biography,Books,2,197.71,2024-11-06,South,UPI,24.0,3.0
+ORD11052,CUST1131,Self-Help Book,Books,4,781.58,2024-02-25,North,Cash on Delivery,32.0,3.0
+ORD10300,CUST1153,Water Bottle,Home & Kitchen,4,363.29,2024-04-25,West,UPI,49.0,5.0
+ORD10668,CUST1293,Mixer Grinder,Home & Kitchen,5,4140.28,24/06/2024,South,Net Banking,29.0,2.0
+ORD10832,CUST1222,Sneakers,Clothing,1,1489.95,2024-10-27,West,Debit Card,55.0,4.0
+ORD10508,CUST1268,Building Blocks,Toys,2,2310.68,2024-09-18,Central,Net Banking,50.0,4.0
+ORD10074,CUST1169,Jacket,Clothing,2,3099.05,2024-11-13,,Cash on Delivery,33.0,5.0
+ORD10573,CUST1081,Bluetooth Speaker,Electronics,2,32708.49,2024-08-16,East,Credit Card,25.0,5.0
+ORD10880,CUST1093,Action Figure,Toys,3,2878.38,2024-04-24,West,Credit Card,56.0,5.0
+ORD10057,CUST1256,Laptop,Electronics,5,59113.21,2024-05-28,North,Net Banking,0.0,
+ORD11132,CUST1166,Dumbbell Set,Sports,5,500.0,15/05/2024,South,Cash on Delivery,43.0,4.0
+ORD10500,CUST1190,Smartphone,Electronics,3,47870.75,2024-05-07,North,Debit Card,53.0,4.0
+ORD10530,CUST1088,Water Bottle,Home & Kitchen,1,6247.59,2024-12-06,NORTH,Cash on Delivery,38.0,5.0
+ORD10297,CUST1203,Water Bottle,Home & Kitchen,4,7008.3,2024-07-06,North,Cash on Delivery,64.0,4.0
+ORD10708,CUST1112,Comic Book,Books,1,899.63,17/04/2024,North,Credit Card,56.0,3.0
+ORD10217,CUST1207,Laptop,Electronics,2,18316.51,2024-02-10,West,Cash on Delivery,36.0,4.0
+ORD11153,CUST1266,Mixer Grinder,Home & Kitchen,2,6451.26,2024-01-13,North,Cash on Delivery,23.0,5.0
+ORD10679,CUST1268,Dumbbell Set,Sports,4,2371.23,2024-11-08,North,Debit Card,40.0,5.0
+ORD10344,CUST1043,Remote Car,Toys,3,2337.84,2024-04-06,CENTRAL,Debit Card,52.0,4.0
+ORD11010,CUST1074,Cookbook,Books,3,157.36,2024-08-02,West,Debit Card,26.0,5.0
+ORD10408,CUST1089,Cycling Helmet,Sports,5,2721.27,2024-02-28,North,UPI,56.0,3.0
+ORD10694,CUST1267,Dress,Clothing,3,1802.89,2024-09-11,East,Cash on Delivery,29.0,
+ORD10504,CUST1102,Yoga Mat,Sports,4,404.64,2024-10-23,East,Cash on Delivery,26.0,5.0
+ORD11182,CUST1060,Lipstick,Beauty,1,2148.73,2024-05-02,South,Net Banking,23.0,4.0
+ORD11051,CUST1233,Face Cream,Beauty,2,504.93,2024-03-09,South,Debit Card,58.0,4.0
+ORD10713,CUST1144,Face Cream,Beauty,2,1173.34,2024-10-21,West, Debit Card  ,54.0,5.0
+ORD10869,CUST1243,Sunscreen,Beauty,70,2118.17,2024-08-05,North,Cash on Delivery,38.0,5.0
+ORD10534,CUST1188,Sunscreen,Beauty,4,1721.57,2024-04-30,Central,Debit Card,43.0,5.0
+ORD10266,CUST1112,Jacket,Clothing,3,2423.28,2024-03-27,North,Credit Card,19.0,3.0
+ORD10006,CUST1226,Bed Sheet Set,Home & Kitchen,5,5829.49,2024-12-11,South,Cash on Delivery,30.0,3.0
+ORD10540,CUST1096,Vacuum Cleaner,Home & Kitchen,3,1137.24,2024-05-02,North,Credit Card,29.0,3.0
+ORD10122,CUST1096,Vacuum Cleaner,Home & Kitchen,4,2014.64,2024-06-26,Central,Cash on Delivery,52.0,4.0
+ORD10650,CUST1108,Fiction Novel,Books,4,394.42,2024-05-15,West,Debit Card,,4.0
+ORD10138,CUST1117,Mixer Grinder,Home & Kitchen,5,4070.1,2024-12-24,North,Debit Card,33.0,3.0
+ORD10163,CUST1244,Sneakers,Clothing,1,1569.75,2024-10-03,East,UPI,56.0,4.0
+ORD11192,CUST1209,Shampoo,Beauty,3,1029.4,2024-07-06,Central,Net Banking,55.0,4.0
+ORD10558,CUST1053,Remote Car,Toys,5,551.47,2024-08-10,West,Net Banking,64.0,4.0
+ORD11081,CUST1252,Smartphone,Electronics,2,44958.37,2024-05-15,Central, Debit Card  ,62.0,4.0
+ORD10043,CUST1000,Sunscreen,Beauty,5,242.38,2024-04-30,East,Net Banking,34.0,3.0
+ORD10778,CUST1157,Comic Book,Books,2,199.63,2024-11-08,East,Credit Card,59.0,5.0
+ORD10955,CUST1278,T-Shirt,Clothing,2,3309.48,2024-01-17,EAST,Net Banking,59.0,4.0
+ORD10319,CUST1295,Self-Help Book,Books,5,599.47,2024-10-23,East,Credit Card,55.0,2.0
+ORD10812,CUST1297,Lipstick,Beauty,5,685.33,2024-09-14,East,Credit Card,27.0,4.0
+ORD11045,CUST1006,Comic Book,Books,2,236.54,2024-10-19,East,Cash on Delivery,61.0,4.0
+ORD10546,CUST1253,Laptop,Electronics,5,18992.24,2024-11-28,Central,Net Banking,64.0,5.0
+ORD10294,CUST1168,Action Figure,Toys,4,200.09,2024-10-13,EAST,Credit Card,45.0,3.0
+ORD10447,CUST1288,Vacuum Cleaner,Home & Kitchen,5,864.12,2024-11-05,West,Debit Card,42.0,4.0
+ORD10568,CUST1210,Sunscreen,Beauty,2,2299.92,2024-11-24,Central,Credit Card,59.0,3.0
+ORD10664,CUST1067,Laptop,Electronics,5,21966.91,2024-01-27,West,Debit Card,44.0,5.0
+ORD10598,CUST1091,Perfume,Beauty,5,1831.81,2024-09-07,West,UPI,46.0,5.0
+ORD10019,CUST1298,Wireless Earbuds,Electronics,5,618012.3810559211,2024-01-20,North,Cash on Delivery,40.0,1.0
+ORD10463,CUST1127,Board Game,Toys,5,2887.39,2024-03-17,Central,Credit Card,38.0,1.0
+ORD10840,CUST1236,Shampoo,Beauty,3,174.05,2024-11-20,South,Debit Card,36.0,5.0
+ORD10746,CUST1145,Wireless Earbuds,Electronics,4,57220.74,2024-05-16,Central,Net Banking,31.0,1.0
+ORD11145,CUST1037,Dumbbell Set,Sports,1,4642.33,2024-12-13,North,Credit Card,25.0,2.0
+ORD11064,CUST1070,Sunscreen,Beauty,2,1879.73,2024-08-03,Central,Cash on Delivery,38.0,1.0
+ORD10489,CUST1022,Smartwatch,Electronics,5,19924.7,2024-11-10,North,Debit Card,55.0,3.0
+ORD11122,CUST1104,Shampoo,Beauty,4,2318.33,2024-07-03,SOUTH,Net Banking,39.0,1.0
+ORD10685,CUST1050,Bluetooth Speaker,Electronics,4,13514.04,2024-12-02,CENTRAL,Debit Card,41.0,3.0
+ORD10137,CUST1210,Cricket Bat,Sports,5,5003.24,2024-04-22,North, Debit Card  ,45.0,5.0
+ORD10526,CUST1053,Laptop,Electronics,2,50718.37,2024-10-13,Central,Cash on Delivery,60.0,5.0
+ORD10536,CUST1217,Cricket Bat,Sports,1,4799.46,2024-07-17,Central,UPI,42.0,3.0
+ORD10185,CUST1273,Self-Help Book,Books,1,705.68,2024-03-05,East,UPI,26.0,5.0
+ORD11121,CUST1072,Biography,Books,5,639.92,25/10/2024,South,UPI,42.0,5.0
+ORD10929,CUST1066,Bluetooth Speaker,Electronics,4,25761.86,2024-10-19,South,Debit Card,60.0,4.0
+ORD11167,CUST1112,Action Figure,Toys,4,702.58,2024-06-09,Central,Cash on Delivery,25.0,4.0
+ORD11074,CUST1263,Vacuum Cleaner,Home & Kitchen,2,6951.97,2024-07-15,Central,Cash on Delivery,35.0,5.0
+ORD11078,CUST1112,Running Shoes,Sports,3,348.37,2024-09-21,Central,Net Banking,,1.0
+ORD11157,CUST1212,Board Game,Toys,1,434.03,2024-01-02,West,Debit Card,39.0,1.0
+ORD10623,CUST1012,Cricket Bat,Sports,3,2499.4,2024-01-08,Central,Net Banking,64.0,4.0
+ORD10327,CUST1182,Puzzle Set,Toys,1,2474.69,2024-07-28,West,Cash on Delivery,36.0,5.0
+ORD10317,CUST1213,Perfume,Beauty,5,1867.57,2024-12-17,Central,UPI,35.0,4.0
+ORD10858,CUST1172,Laptop,Electronics,2,55062.13,2024-01-14,West,Debit Card,49.0,4.0
+ORD11183,CUST1205,Jacket,Clothing,4,3028.07,2024-10-10,East,Cash on Delivery,52.0,5.0
+ORD11005,CUST1110,T-Shirt,Clothing,4,686.36,2024-08-09,South,Debit Card,61.0,
+ORD10743,CUST1039,Cricket Bat,Sports,1,1945.4,2024-06-02,West, UPI  ,23.0,3.0
+ORD11025,CUST1200,Non-stick Pan,Home & Kitchen,3,7565.95,2024-06-08,Central,UPI,54.0,4.0
+ORD10492,CUST1227,Face Cream,Beauty,1,2328.46,2024-04-19,East,,25.0,5.0
+ORD11148,CUST1153,Puzzle Set,Toys,4,1792.6,2024-10-12,NORTH,Credit Card,46.0,5.0
+ORD10797,CUST1241,Board Game,Toys,5,1180.02,2024-05-21,NORTH,Net Banking,32.0,2.0
+ORD10148,CUST1007,Dumbbell Set,Sports,4,4848.11,2024-02-11,West,Cash on Delivery,23.0,5.0
+ORD10510,CUST1122,Mixer Grinder,Home & Kitchen,5,2246.85,2024-08-06,South,UPI,41.0,4.0
+ORD10982,CUST1094,Jeans,Clothing,2,2925.1,2024-05-24,North,Debit Card,23.0,5.0
+ORD10980,CUST1125,Sunscreen,Beauty,1,17702.256048853436,2024-02-16,South,UPI,51.0,5.0
+ORD10941,CUST1240,Face Cream,Beauty,2,2468.24,2024-07-21,North,Cash on Delivery,23.0,2.0
+ORD11077,CUST1031,Puzzle Set,Toys,4,1769.42,2024-05-20,SOUTH,UPI,46.0,2.0
+ORD10365,CUST1181,Self-Help Book,Books,5,713.83,2024-03-22,Central,Net Banking,39.0,5.0
+ORD10507,CUST1217,Biography,Books,1,362.0,2024-12-24,South, UPI  ,62.0,4.0
+ORD10462,CUST1279,Remote Car,Toys,3,2784.87,2024-12-09,North,Cash on Delivery,51.0,5.0
+ORD10833,CUST1130,Yoga Mat,Sports,5,5955.82,2024-07-05,North,UPI,51.0,4.0
+ORD10828,CUST1149,Comic Book,Books,1,675.53,2024-04-20,North,UPI,51.0,5.0
+ORD10969,CUST1235,Cricket Bat,Sports,2,4025.3,2024-05-09,West,Cash on Delivery,41.0,5.0
+ORD11184,CUST1121,Fiction Novel,Books,1,311.35,2024-11-28,West,UPI,27.0,4.0
+ORD10232,CUST1102,Non-stick Pan,Home & Kitchen,5,6887.01,2024-10-08,West,Credit Card,45.0,5.0
+ORD10454,CUST1298,Biography,Books,1,893.87,2024-03-26,North,Cash on Delivery,44.0,5.0
+ORD11194,CUST1046,Cookbook,Books,1,287.23,2024-02-12,South,Net Banking,40.0,3.0
+ORD10825,CUST1044,Wireless Earbuds,Electronics,4,41229.04,2024-07-03,North,UPI,46.0,5.0
+ORD10432,CUST1252,Non-stick Pan,Home & Kitchen,1,4444.05,2024-08-15,North,Credit Card,23.0,4.0
+ORD10509,CUST1222,Mixer Grinder,Home & Kitchen,5,6617.53,2024-12-19,SOUTH,Debit Card,45.0,4.0
+ORD10158,CUST1221,Cookbook,Books,1,594.92,2024-07-01,CENTRAL,Credit Card,47.0,4.0
+ORD10315,CUST1034,Bed Sheet Set,Home & Kitchen,5,5895.9,2024-10-01,South,Cash on Delivery,45.0,4.0
+ORD10256,CUST1245,Water Bottle,Home & Kitchen,2,4697.59,2024-09-12,East,Cash on Delivery,48.0,4.0
+ORD10952,CUST1296,Comic Book,Books,2,757.4,25/09/2024,East,Debit Card,,3.0
+ORD10096,CUST1261,Jeans,Clothing,2,1208.33,2024-10-08,, Debit Card  ,61.0,4.0
+ORD11193,CUST1267,Dumbbell Set,Sports,1,3938.62,2024-09-25,South,Debit Card,19.0,5.0
+ORD10483,CUST1187,Action Figure,Toys,5,1132.28,2024-12-05,NORTH,Net Banking,18.0,5.0
+ORD10384,CUST1034,Puzzle Set,Toys,2,1673.06,2024-05-29,West,Net Banking,55.0,2.0
+ORD10609,CUST1196,Smartwatch,Electronics,3,36297.71,2024-12-14,Central,UPI,38.0,3.0
+ORD10177,CUST1202,Shampoo,Beauty,1,1564.97,30/12/2024,East,Credit Card,25.0,5.0
+ORD10918,CUST1250,Face Cream,Beauty,4,425.59,2024-05-25,Central,Net Banking,43.0,4.0
+ORD10328,CUST1006,Board Game,Toys,3,350.56,2024-06-22,EAST,Debit Card,51.0,2.0
+ORD10314,CUST1005,Face Cream,Beauty,5,1435.28,2024-11-14,West,Net Banking,64.0,4.0
+ORD10415,CUST1197,Sunscreen,Beauty,3,2289.01,2024-04-09,West,Cash on Delivery,39.0,3.0
+ORD10357,CUST1153,Fiction Novel,Books,5,704.06,2024-09-22,,Cash on Delivery,63.0,4.0
+ORD10347,CUST1129,Non-stick Pan,Home & Kitchen,4,1754.89,2024-01-25,Central,UPI,55.0,3.0
+ORD10518,CUST1047,Remote Car,Toys,2,350.01,2024-02-28,West,Credit Card,54.0,3.0
+ORD10298,CUST1210,Shampoo,Beauty,4,1963.05,2024-08-27,East,Cash on Delivery,32.0,4.0
+ORD10455,CUST1203,Smartphone,Electronics,3,20777.53,2024-05-24,East,Net Banking,46.0,5.0
+ORD10691,CUST1089,Jacket,Clothing,1,2411.43,2024-11-02,East,Credit Card,57.0,3.0
+ORD10824,CUST1107,Dress,Clothing,2,2679.49,2024-07-26,Central,UPI,21.0,4.0
+ORD10800,CUST1085,Fiction Novel,Books,190,168.61,2024-10-02,South, Debit Card  ,,4.0
+ORD10716,CUST1082,Dress,Clothing,3,2763.98,2024-12-16,East,UPI,63.0,3.0
+ORD11158,CUST1069,Smartwatch,Electronics,1,33972.49,2024-12-18,Central,Net Banking,57.0,5.0
+ORD10669,CUST1042,Dress,Clothing,3,3104.2,2024-03-11,West,UPI,62.0,4.0
+ORD10249,CUST1221,Bluetooth Speaker,Electronics,4,21829.16,2024-04-07,South,Cash on Delivery,51.0,4.0
+ORD10977,CUST1294,Jacket,Clothing,2,1211.9,2024-09-13,West,Credit Card,64.0,3.0
+ORD10015,CUST1193,Self-Help Book,Books,3,394.05,2024-05-14,East,Credit Card,50.0,4.0
+ORD11024,CUST1289,Dumbbell Set,Sports,4,2902.12,2024-07-11,East,Net Banking,29.0,
+ORD10159,CUST1254,Non-stick Pan,Home & Kitchen,5,4872.03,2024-08-03,North, Net Banking  ,40.0,4.0
+ORD10740,CUST1099,Smartwatch,Electronics,4,8783.56,2024-07-12,CENTRAL,Cash on Delivery,43.0,5.0
+ORD10620,CUST1038,Board Game,Toys,2,1253.36,2024-08-23,West,Cash on Delivery,52.0,4.0
+ORD10360,CUST1252,Dress,Clothing,2,2086.15,2024-10-20,Central,Cash on Delivery,39.0,4.0
+ORD10048,CUST1219,Dumbbell Set,Sports,3,1274.06,2024-01-26,East,Net Banking,61.0,3.0
+ORD10202,CUST1116,Fiction Novel,Books,3,894.33,2024-03-22,West,Credit Card,18.0,3.0
+ORD10330,CUST1034,Perfume,Beauty,3,357.16,2024-05-02,East,Debit Card,50.0,3.0
+ORD10677,CUST1005,Comic Book,Books,4,867.01,2024-03-22,West,Credit Card,54.0,5.0
+ORD10921,CUST1229,Dress,Clothing,4,49450.76464355612,2024-07-24,South,Credit Card,61.0,4.0
+ORD10112,CUST1253,Fiction Novel,Books,1,471.15,2024-10-06,West,UPI,,5.0
+ORD10338,CUST1078,Self-Help Book,Books,2,891.63,2024-10-22,South,Credit Card,21.0,5.0
+ORD10597,CUST1206,Face Cream,Beauty,2,1145.08,2024-02-14,East,Cash on Delivery,47.0,4.0
+ORD10307,CUST1228,Smartphone,Electronics,4,57106.17,2024-09-27,South,Cash on Delivery,56.0,4.0
+ORD10565,CUST1080,Cricket Bat,Sports,4,841.73,2024-03-19,North,UPI,30.0,4.0
+ORD10422,CUST1129,Fiction Novel,Books,5,663.54,2024-05-22,West,Debit Card,58.0,1.0
+ORD10416,CUST1254,Lipstick,Beauty,5,2179.91,2024-07-25,East,UPI,57.0,5.0
+ORD10968,CUST1159,Laptop,Electronics,4,45900.71,2024-11-26,North,Debit Card,24.0,4.0
+ORD10410,CUST1136,Bluetooth Speaker,Electronics,1,16290.99,2024-04-29,SOUTH,Net Banking,32.0,4.0
+ORD10997,CUST1275,Mixer Grinder,Home & Kitchen,1,3679.09,2024-08-07,East,UPI,39.0,5.0
+ORD10815,CUST1229,Jeans,Clothing,1,581.17,2024-03-25,South,Credit Card,63.0,4.0
+ORD10870,CUST1292,Water Bottle,Home & Kitchen,1,5185.33,2024-05-13,North,Credit Card,30.0,4.0
+ORD10655,CUST1135,Self-Help Book,Books,5,657.11,2024-04-24,Central,Net Banking,58.0,5.0
+ORD10395,CUST1052,Dumbbell Set,Sports,2,5191.78,2024-03-04,Central,Cash on Delivery,28.0,1.0
+ORD10627,CUST1185,Cookbook,Books,5,392.62,2024-07-28,NORTH,Debit Card,46.0,5.0
+ORD10459,CUST1188,Building Blocks,Toys,3,1562.9,2024-02-14,West,UPI,53.0,5.0
+ORD10643,CUST1186,Cookbook,Books,1,234.64,2024-08-06,North,Debit Card,21.0,5.0
+ORD10127,CUST1108,Mixer Grinder,Home & Kitchen,3,7660.71,2024-07-29,East,Cash on Delivery,60.0,4.0
+ORD10699,CUST1248,Yoga Mat,Sports,5,1440.05,2024-07-20,East,Debit Card,30.0,5.0
+ORD10961,CUST1238,Bed Sheet Set,Home & Kitchen,5,94920.93324933333,2024-07-23,West,Credit Card,56.0,4.0
+ORD10547,CUST1153,Non-stick Pan,Home & Kitchen,2,773.79,2024-08-19,East, Net Banking  ,47.0,5.0
+ORD10611,CUST1254,Cookbook,Books,1,360.53,2024-09-01,South,Cash on Delivery,22.0,4.0
+ORD10449,CUST1008,Cycling Helmet,Sports,1,3992.0,2024-03-05,West,Credit Card,64.0,2.0
+ORD11131,CUST1210,Action Figure,Toys,2,1846.71,2024-10-30,North,Cash on Delivery,21.0,2.0
+ORD10080,CUST1175,Sneakers,Clothing,5,-108690.32435756571,2024-02-09,South,UPI,30.0,3.0
+ORD10799,CUST1121,T-Shirt,Clothing,2,1425.23,2024-09-17,South,Debit Card,37.0,4.0
+ORD10215,CUST1046,Cookbook,Books,4,735.75,2024-01-29,South,Debit Card,58.0,5.0
+ORD10632,CUST1018,Sunscreen,Beauty,4,2086.82,2024-03-25,East,Cash on Delivery,46.0,4.0
+ORD10030,CUST1038,Building Blocks,Toys,5,2176.33,2024-08-26,West,Credit Card,27.0,5.0
+ORD10242,CUST1268,Board Game,Toys,1,1074.15,2024-03-26,South,Credit Card,49.0,4.0
+ORD10651,CUST1159,Board Game,Toys,1,1698.34,2024-07-06,West,Debit Card,63.0,4.0
+ORD10209,CUST1122,Building Blocks,Toys,5,645.27,2024-09-27,East,Credit Card,64.0,5.0
+ORD10557,CUST1230,Bed Sheet Set,Home & Kitchen,1,3784.12,2024-08-22,East,Debit Card,34.0,4.0
+ORD10435,CUST1036,Lipstick,Beauty,2,624.89,2024-08-22,East,Credit Card,56.0,4.0
+ORD11151,CUST1108,Laptop,Electronics,2,12756.05,2024-10-14,East,Debit Card,58.0,3.0
+ORD11119,CUST1133,Bed Sheet Set,Home & Kitchen,5,2009.48,2024-03-10,South,UPI,44.0,4.0
+ORD10578,CUST1114,Dumbbell Set,Sports,1,3147.82,2024-10-04,West,UPI,19.0,5.0
+ORD10403,CUST1081,Jeans,Clothing,2,2692.07,2024-04-25,Central,Credit Card,64.0,5.0
+ORD10321,CUST1225,Cricket Bat,Sports,5,5504.34,2024-08-23,South,,42.0,4.0
+ORD10362,CUST1282,Dumbbell Set,Sports,2,3587.81,2024-12-08,Central,Credit Card,38.0,3.0
+ORD10271,CUST1208,Jeans,Clothing,3,1460.19,2024-03-18,Central,UPI,63.0,3.0
+ORD10466,CUST1205,T-Shirt,Clothing,3,305.12,2024-12-07,Central,Cash on Delivery,,5.0
+ORD11093,CUST1006,Mixer Grinder,Home & Kitchen,1,7161.59,2024-06-17,South,Debit Card,42.0,5.0
+ORD10789,CUST1051,Non-stick Pan,Home & Kitchen,5,5761.62,2024-01-18,Central,,,5.0
+ORD10277,CUST1145,Self-Help Book,Books,2,179.45,2024-04-05,West,Cash on Delivery,34.0,5.0
+ORD11091,CUST1256,Building Blocks,Toys,5,811.94,2024-04-20,East,Credit Card,33.0,4.0
+ORD11168,CUST1153,Bluetooth Speaker,Electronics,5,13313.54,2024-11-20,East,Debit Card,19.0,4.0
+ORD11011,CUST1233,Non-stick Pan,Home & Kitchen,3,3217.89,2024-11-08,South,Net Banking,22.0,2.0
+ORD10708,CUST1112,Comic Book,Books,1,899.63,2024-04-17,North,Credit Card,56.0,3.0
+ORD10442,CUST1117,Dumbbell Set,Sports,5,897.56,2024-10-08,NORTH,Net Banking,51.0,4.0
+ORD10299,CUST1153,Shampoo,Beauty,2,873.26,2024-03-05,East,UPI,64.0,4.0
+ORD10375,CUST1299,Water Bottle,Home & Kitchen,1,7531.41,2024-01-10,East,Cash on Delivery,38.0,2.0
+ORD10674,CUST1119,Shampoo,Beauty,4,328.25,2024-02-05,NORTH,Cash on Delivery,21.0,4.0
+ORD10816,CUST1284,Lipstick,Beauty,1,2049.2,2024-04-22,North,Credit Card,32.0,4.0
+ORD10621,CUST1085,Smartphone,Electronics,1,39416.58,2024-12-29,West,Debit Card,52.0,5.0
+ORD10472,CUST1183,T-Shirt,Clothing,1,2179.58,2024-11-18,East,Net Banking,,5.0
+ORD10591,CUST1297,Self-Help Book,Books,5,219.97,2024-12-20,Central,Debit Card,58.0,1.0
+ORD11112,CUST1096,Perfume,Beauty,5,1043.89,2024-06-17,South,UPI,33.0,2.0
+ORD10388,CUST1210,Water Bottle,Home & Kitchen,5,7646.4,2024-02-25,,Credit Card,57.0,2.0
+ORD10022,CUST1057,Vacuum Cleaner,Home & Kitchen,2,6720.64,2024-10-16,North,Net Banking,18.0,5.0
+ORD10644,CUST1198,Sunscreen,Beauty,2,1070.66,2024-05-29,Central,Cash on Delivery,27.0,5.0
+ORD10926,CUST1110,Puzzle Set,Toys,1,374.86,2024-09-05,West,UPI,47.0,5.0
+ORD10423,CUST1191,T-Shirt,Clothing,3,322.69,2024-10-07,North,Net Banking,20.0,5.0
+ORD11008,CUST1149,Yoga Mat,Sports,3,1299.84,2024-04-09,West,Debit Card,42.0,2.0
+ORD10755,CUST1276,Dress,Clothing,3,3185.88,2024-02-21,Central,Net Banking,59.0,3.0
+ORD10956,CUST1289,Self-Help Book,Books,1,428.17,2024-01-15,West,Cash on Delivery,53.0,4.0
+ORD11159,CUST1014,Perfume,Beauty,1,1871.29,2024-07-14,North,Net Banking,57.0,4.0
+ORD10142,CUST1227,Yoga Mat,Sports,3,3334.8,2024-06-08,East,Cash on Delivery,41.0,4.0
+ORD10050,CUST1260,Jeans,Clothing,2,1331.53,2024-02-07,East,Credit Card,22.0,5.0
+ORD10706,CUST1283,Jacket,Clothing,2,620.77,2024-06-23,East,Cash on Delivery,49.0,4.0
+ORD10791,CUST1218,Remote Car,Toys,1,1343.02,2024-09-21,Central,UPI,61.0,3.0
+ORD10081,CUST1167,Shampoo,Beauty,4,1748.33,2024-07-06,Central,UPI,62.0,5.0
+ORD10482,CUST1027,Cycling Helmet,Sports,4,1937.37,2024-04-15,South, Credit Card  ,56.0,4.0
+ORD10321,CUST1225,Cricket Bat,Sports,5,5504.34,2024-08-23,South,,42.0,4.0
+ORD11019,CUST1160,Yoga Mat,Sports,4,4848.21,2024-01-01,NORTH,Net Banking,41.0,4.0
+ORD10924,CUST1219,Water Bottle,Home & Kitchen,1,6094.32,2024-03-17,East,Net Banking,53.0,1.0
+ORD11171,CUST1293,Fiction Novel,Books,1,862.27,2024-05-29,West,Credit Card,63.0,3.0
+ORD10066,CUST1003,Shampoo,Beauty,2,426.72,2024-02-03,North,Net Banking,42.0,4.0
+ORD10976,CUST1007,Jacket,Clothing,5,383.08,2024-01-09,East,Debit Card,,5.0
+ORD10571,CUST1001,Cycling Helmet,Sports,3,2573.28,2024-01-31,South,Cash on Delivery,38.0,3.0
+ORD10783,CUST1196,Yoga Mat,Sports,2,2550.29,2024-10-14,SOUTH,Debit Card,55.0,5.0
+ORD10417,CUST1169,Bed Sheet Set,Home & Kitchen,5,3653.01,2024-01-12,Central,Debit Card,45.0,2.0
+ORD11065,CUST1074,Dress,Clothing,5,2096.08,2024-03-23,West,Cash on Delivery,32.0,5.0
+ORD10064,CUST1001,Dumbbell Set,Sports,1,2464.25,2024-09-12,North,Debit Card,,3.0
+ORD10960,CUST1145,Sunscreen,Beauty,2,1603.92,2024-03-10,East,Cash on Delivery,50.0,4.0
+ORD10951,CUST1227,Sneakers,Clothing,2,1878.56,15/04/2024,NORTH,Credit Card,62.0,5.0
+ORD10739,CUST1024,Smartwatch,Electronics,3,37923.62,2024-10-17,North,Credit Card,31.0,4.0
+ORD10491,CUST1238,Dress,Clothing,2,657.23,2024-07-18,West,UPI,20.0,5.0
+ORD10744,CUST1227,Shampoo,Beauty,2,393.4,2024-08-15,East,Net Banking,33.0,5.0
+ORD10839,CUST1195,Building Blocks,Toys,4,2549.54,2024-05-13,South,Credit Card,21.0,5.0
+ORD10065,CUST1279,Dress,Clothing,1,1859.78,2024-02-09,South,Net Banking,42.0,3.0
+ORD11070,CUST1015,Sunscreen,Beauty,5,1727.06,2024-02-02,East,UPI,53.0,5.0
+ORD10335,CUST1131,Remote Car,Toys,5,1253.96,2024-06-13,North,Net Banking,59.0,3.0
+ORD11027,CUST1213,Laptop,Electronics,3,48816.15,2024-02-21,West,Net Banking,29.0,4.0
+ORD10296,CUST1053,Bed Sheet Set,Home & Kitchen,2,3817.75,2024-12-05,CENTRAL,UPI,50.0,5.0
+ORD10419,CUST1165,Lipstick,Beauty,2,727.67,2024-05-29,South,Cash on Delivery,52.0,5.0
+ORD10438,CUST1294,Cricket Bat,Sports,1,5065.65,2024-05-20,Central,Cash on Delivery,45.0,4.0
+ORD10261,CUST1236,Action Figure,Toys,1,2302.16,2024-06-19,NORTH,Credit Card,49.0,4.0
+ORD10737,CUST1192,Remote Car,Toys,1,665.96,2024-10-07,South,Cash on Delivery,37.0,4.0
+ORD10281,CUST1271,Bed Sheet Set,Home & Kitchen,1,5903.03,2024-10-24,West,Cash on Delivery,30.0,4.0
+ORD10830,CUST1045,Remote Car,Toys,5,8423.952490092499,2024-09-04,East,,29.0,5.0
+ORD10718,CUST1182,Dress,Clothing,5,2548.93,2024-05-26,Central,Net Banking,23.0,4.0
+ORD10188,CUST1100,T-Shirt,Clothing,4,1823.1,2024-01-13,South, Net Banking  ,30.0,4.0
+ORD11020,CUST1140,Mixer Grinder,Home & Kitchen,1,298.61,2024-11-25,North, Net Banking  ,,4.0
+ORD10251,CUST1124,Smartwatch,Electronics,5,5160.04,2024-10-04,South,UPI,45.0,4.0
+ORD10795,CUST1075,Fiction Novel,Books,2,861.73,2024-09-14,South,Debit Card,49.0,5.0
+ORD10754,CUST1147,Dumbbell Set,Sports,3,5984.2,2024-10-04,South,Debit Card,31.0,4.0
+ORD10514,CUST1078,Mixer Grinder,Home & Kitchen,5,7181.66,30/09/2024,East,Credit Card,46.0,5.0
+ORD11098,CUST1295,Comic Book,Books,2,739.12,2024-11-18,North,Debit Card,28.0,5.0
+ORD10487,CUST1116,Bed Sheet Set,Home & Kitchen,3,1502.21,2024-02-11,West,Net Banking,23.0,2.0
+ORD10273,CUST1145,Non-stick Pan,Home & Kitchen,4,733.91,2024-12-02,East,UPI,37.0,4.0
+ORD11013,CUST1275,Action Figure,Toys,1,2005.59,2024-12-21,North,Net Banking,,3.0
+ORD11105,CUST1130,Jacket,Clothing,1,1444.57,2024-06-21,Central,Net Banking,48.0,5.0
+ORD10448,CUST1277,Lipstick,Beauty,3,1334.2,2024-02-03,West,Credit Card,50.0,4.0
+ORD10411,CUST1171,Jeans,Clothing,3,1596.63,27/02/2024,North,Credit Card,55.0,
+ORD11092,CUST1239,Wireless Earbuds,Electronics,2,26908.82,2024-05-11,North,Cash on Delivery,42.0,3.0
+ORD10801,CUST1175,Wireless Earbuds,Electronics,5,26504.23,2024-02-24,South, Net Banking  ,25.0,5.0
+ORD11143,CUST1229,Comic Book,Books,2,529.0,2024-05-10,CENTRAL,Debit Card,64.0,2.0
+ORD11033,CUST1046,Board Game,Toys,5,1293.44,2024-06-10,Central,Debit Card,19.0,5.0
+ORD10149,CUST1258,Puzzle Set,Toys,3,2032.02,2024-04-16,Central,Cash on Delivery,47.0,4.0
+ORD10218,CUST1289,Remote Car,Toys,3,898.67,2024-09-14,CENTRAL,Cash on Delivery,18.0,2.0
+ORD10239,CUST1221,Bed Sheet Set,Home & Kitchen,5,1689.23,25/07/2024,West,Cash on Delivery,54.0,5.0
+ORD11038,CUST1036,Bluetooth Speaker,Electronics,1,55294.19,2024-02-15,East,UPI,21.0,5.0
+ORD10192,CUST1103,Building Blocks,Toys,4,943.63,2024-08-11,Central,Credit Card,50.0,5.0
+ORD10191,CUST1137,T-Shirt,Clothing,3,1593.73,2024-07-06,South,Credit Card,37.0,4.0
+ORD11163,CUST1299,Yoga Mat,Sports,5,2400.89,2024-03-02,East,Credit Card,47.0,
+ORD10635,CUST1140,Yoga Mat,Sports,3,5269.64,2024-02-19,South,Debit Card,57.0,5.0
+ORD11058,CUST1068,T-Shirt,Clothing,1,-1961.09,2024-07-13,East,Debit Card,20.0,3.0
+ORD10900,CUST1008,Dumbbell Set,Sports,3,5375.41,2024-12-10,West,Debit Card,46.0,4.0
+ORD10886,CUST1041,Bed Sheet Set,Home & Kitchen,5,32923.45709563284,2024-11-02,East,Debit Card,50.0,5.0
+ORD11060,CUST1144,Water Bottle,Home & Kitchen,5,6770.38,2024-05-25,East,Cash on Delivery,33.0,5.0
+ORD10752,CUST1293,Biography,Books,2,217.74,2024-06-14,,UPI,37.0,4.0
+ORD10582,CUST1271,Shampoo,Beauty,3,1003.49,2024-11-13,East,Net Banking,18.0,5.0
+ORD10748,CUST1248,Bed Sheet Set,Home & Kitchen,3,3434.65,2024-07-22,South,Net Banking,43.0,3.0
+ORD11141,CUST1093,Bluetooth Speaker,Electronics,4,56360.58,2024-11-06,West,Debit Card,31.0,4.0
+ORD10323,CUST1271,Yoga Mat,Sports,3,4903.99,2024-04-18,South,Net Banking,48.0,3.0
+ORD10985,CUST1268,Action Figure,Toys,2,302.57,2024-09-24,North,Debit Card,48.0,4.0
+ORD11080,CUST1013,Cookbook,Books,3,211.06,2024-01-12,South,Debit Card,48.0,2.0
+ORD10698,CUST1049,Cycling Helmet,Sports,4,306.45,2024-02-01,Central,Credit Card,47.0,5.0
+ORD10437,CUST1135,Jacket,Clothing,5,2720.93,2024-12-29,West,UPI,56.0,2.0
+ORD10819,CUST1009,Bluetooth Speaker,Electronics,3,4927.57,2024-03-11,West,Net Banking,34.0,4.0
+ORD10891,CUST1230,Non-stick Pan,Home & Kitchen,2,5962.85,2024-07-15,South,,37.0,5.0
+ORD10341,CUST1206,Building Blocks,Toys,3,1724.97,2024-11-16,East,Credit Card,44.0,5.0
+ORD10002,CUST1166,Board Game,Toys,2,1432.43,2024-09-20,East,Credit Card,53.0,3.0
+ORD10229,CUST1246,Board Game,Toys,5,664.09,2024-05-01,South,Cash on Delivery,53.0,2.0
+ORD10721,CUST1022,Smartwatch,Electronics,1,40998.58,2024-11-17,North,Debit Card,,5.0
+ORD11187,CUST1088,Shampoo,Beauty,4,992.55,2024-09-28,NORTH,Net Banking,48.0,4.0
+ORD10076,CUST1139,Building Blocks,Toys,3,1508.72,2024-11-28,South,Credit Card,24.0,5.0
+ORD10916,CUST1299,Smartwatch,Electronics,1,59942.05,2024-04-27,Central,,20.0,3.0
+ORD10371,CUST1100,Dress,Clothing,3,3021.61,2024-12-14,North,Net Banking,32.0,4.0
+ORD10180,CUST1140,Bluetooth Speaker,Electronics,5,49582.71,2024-09-16,East,UPI,25.0,2.0
+ORD10756,CUST1230,Cookbook,Books,4,675.14,2024-09-14,South,Cash on Delivery,25.0,3.0
+ORD10577,CUST1261,Cycling Helmet,Sports,2,1389.0,2024-09-06,West,Credit Card,25.0,5.0
+ORD10781,CUST1054,Cycling Helmet,Sports,3,1394.64,2024-02-14,South,Net Banking,63.0,4.0
+ORD10806,CUST1149,Dress,Clothing,5,2072.26,2024-02-23,North,Debit Card,21.0,2.0
+ORD11053,CUST1079,Sunscreen,Beauty,2,1102.18,2024-05-20,Central,Debit Card,63.0,3.0
+ORD11044,CUST1206,Smartwatch,Electronics,5,19942.49,2024-09-01,South,Debit Card,39.0,5.0
+ORD10687,CUST1066,Self-Help Book,Books,5,512.69,2024-06-20,South,Net Banking,52.0,4.0
+ORD10589,CUST1007,Wireless Earbuds,Electronics,5,6507.57,2024-12-22,North,,31.0,4.0
+ORD10953,CUST1157,Dumbbell Set,Sports,2,415.94,2024-02-25,East,Debit Card,44.0,4.0
+ORD10868,CUST1007,Puzzle Set,Toys,1,2850.21,2024-09-26,WEST,Net Banking,53.0,4.0
+ORD10311,CUST1146,Sunscreen,Beauty,3,317.22,2024-11-28,East,Credit Card,31.0,5.0
+ORD10947,CUST1298,Bed Sheet Set,Home & Kitchen,5,3572.58,2024-10-05,East,Debit Card,53.0,3.0
+ORD10037,CUST1145,Wireless Earbuds,Electronics,1,23539.23,2024-11-06,West,Credit Card,22.0,5.0
+ORD10353,CUST1025,Building Blocks,Toys,1,1530.28,2024-05-19,South,Cash on Delivery,50.0,5.0
+ORD11128,CUST1213,Running Shoes,Sports,2,1470.1,2024-03-27,Central,Cash on Delivery,53.0,4.0
+ORD10236,CUST1206,Sneakers,Clothing,1,1663.43,2024-12-20,Central,UPI,61.0,5.0
+ORD10996,CUST1079,Remote Car,Toys,3,2276.31,2024-10-23,Central,Credit Card,59.0,4.0
+ORD10499,CUST1157,Biography,Books,4,681.85,2024-01-13,West,UPI,34.0,4.0
+ORD10553,CUST1169,Yoga Mat,Sports,5,3489.01,2024-10-25,WEST,Net Banking,24.0,4.0
+ORD10055,CUST1172,Action Figure,Toys,2,2885.41,2024-12-25,South,UPI,29.0,5.0
+ORD10302,CUST1092,Vacuum Cleaner,Home & Kitchen,5,3435.64,2024-11-15,North,Debit Card,24.0,5.0
+ORD10286,CUST1136,Self-Help Book,Books,2,721.26,2024-04-04,Central,Debit Card,27.0,4.0
+ORD10913,CUST1245,Self-Help Book,Books,5,177.19,2024-05-03,South,,23.0,5.0
+ORD10219,CUST1078,Smartphone,Electronics,3,44587.31,2024-10-27,West,Credit Card,26.0,4.0
+ORD10751,CUST1172,Running Shoes,Sports,2,810.8,2024-07-08,West,UPI,47.0,1.0
+ORD10387,CUST1050,Lipstick,Beauty,3,360.48,2024-02-21,East,Net Banking,49.0,5.0
+ORD10782,CUST1176,Remote Car,Toys,2,2360.33,2024-06-01,West,Cash on Delivery,42.0,5.0
+ORD10390,CUST1083,Cycling Helmet,Sports,5,5516.06,2024-06-21,East,UPI,22.0,4.0
+ORD10352,CUST1128,Cycling Helmet,Sports,1,3625.5,2024-03-11,North,UPI,43.0,3.0
+ORD10193,CUST1125,Action Figure,Toys,4,2715.97,2024-08-12,North,Net Banking,39.0,3.0
+ORD10235,CUST1181,Bed Sheet Set,Home & Kitchen,3,3081.96,2024-03-02,North,Credit Card,,
+ORD11041,CUST1102,Cookbook,Books,2,794.48,2024-05-18,Central,Debit Card,45.0,5.0
+ORD10480,CUST1124,Mixer Grinder,Home & Kitchen,2,777.78,2024-02-10,West,Credit Card,44.0,5.0
+ORD10567,CUST1254,Puzzle Set,Toys,2,2949.33,2024-05-07,Central,Cash on Delivery,22.0,1.0
+ORD10116,CUST1120,Running Shoes,Sports,5,5228.71,2024-05-21,West,Credit Card,40.0,3.0
+ORD10925,CUST1240,Biography,Books,3,550.31,2024-01-16,Central,Debit Card,37.0,2.0
+ORD10653,CUST1235,T-Shirt,Clothing,2,1887.44,2024-10-19,South,Credit Card,23.0,5.0
+ORD11026,CUST1031,Lipstick,Beauty,5,1527.38,2024-10-24,North,UPI,26.0,5.0
+ORD11139,CUST1297,Sneakers,Clothing,2,2436.15,2024-04-07,West,Debit Card,33.0,1.0
+ORD10813,CUST1052,Non-stick Pan,Home & Kitchen,59,6576.75,2024-04-04,Central,Net Banking,39.0,5.0
+ORD10943,CUST1040,Wireless Earbuds,Electronics,4,6104.47,2024-03-25,South,Debit Card,,1.0
+ORD10120,CUST1024,Dress,Clothing,4,2785.52,08/06/2024,CENTRAL,UPI,19.0,5.0
+ORD11015,CUST1210,Bed Sheet Set,Home & Kitchen,4,5671.68,2024-07-03,East,UPI,51.0,1.0
+ORD11050,CUST1161,Self-Help Book,Books,5,610.12,28/09/2024,North,Net Banking,25.0,5.0
+ORD10998,CUST1232,Dumbbell Set,Sports,3,352.47,2024-10-30,South, Credit Card  ,24.0,1.0
+ORD10062,CUST1287,Smartwatch,Electronics,2,52219.13,2024-09-05,Central,UPI,50.0,4.0
+ORD10897,CUST1155,Fiction Novel,Books,4,644.65,2024-03-12,East,,58.0,4.0
+ORD10453,CUST1275,Building Blocks,Toys,2,2275.66,2024-01-31,Central,Debit Card,60.0,2.0
+ORD10515,CUST1186,T-Shirt,Clothing,4,2262.15,2024-07-17,West,Debit Card,41.0,4.0
+ORD10570,CUST1193,T-Shirt,Clothing,2,1130.56,2024-09-29,South,,40.0,4.0
+ORD10223,CUST1076,Cricket Bat,Sports,3,3272.26,2024-04-16,NORTH,Credit Card,45.0,5.0
+ORD10613,CUST1250,Cycling Helmet,Sports,3,-4035.68,2024-09-22,West,Credit Card,39.0,5.0
+ORD10221,CUST1092,Action Figure,Toys,3,2199.35,2024-06-16,North,Net Banking,40.0,2.0
+ORD10714,CUST1082,Bed Sheet Set,Home & Kitchen,1,620.96,2024-09-23,East,Net Banking,38.0,5.0
+ORD10843,CUST1259,Board Game,Toys,5,743.0,2024-06-28,South, Net Banking  ,57.0,4.0
+ORD10465,CUST1164,Wireless Earbuds,Electronics,5,17213.04,2024-11-28,Central,Cash on Delivery,18.0,1.0
+ORD10052,CUST1077,Bed Sheet Set,Home & Kitchen,2,4788.79,2024-05-04,North,Credit Card,42.0,4.0
+ORD11126,CUST1049,Sunscreen,Beauty,2,935.95,2024-03-21,South,Credit Card,49.0,3.0
+ORD10485,CUST1196,Cookbook,Books,1,551.6,2024-08-02,West,Debit Card,51.0,5.0
+ORD11173,CUST1088,Jeans,Clothing,5,3300.94,2024-05-09,West,Net Banking,32.0,3.0
+ORD10981,CUST1268,Board Game,Toys,1,1112.06,2024-04-07,South,UPI,55.0,
+ORD10155,CUST1038,Running Shoes,Sports,1,5471.01,2024-02-15,,Net Banking,25.0,2.0
+ORD11076,CUST1040,Bluetooth Speaker,Electronics,1,28988.56,2024-01-18,East,Debit Card,38.0,4.0
+ORD10600,CUST1089,Puzzle Set,Toys,4,1965.11,2024-01-26,East,Debit Card,53.0,3.0
+ORD10937,CUST1065,Remote Car,Toys,1,2573.72,2024-03-04,SOUTH,Debit Card,19.0,3.0
+ORD10248,CUST1006,Shampoo,Beauty,5,444.27,2024-10-19,South,Credit Card,64.0,4.0
+ORD10441,CUST1043,Smartphone,Electronics,4,13744.41,2024-04-02,South,Cash on Delivery,35.0,4.0
+ORD11116,CUST1000,Non-stick Pan,Home & Kitchen,4,2449.98,2024-07-29,CENTRAL,Cash on Delivery,42.0,1.0
+ORD11129,CUST1038,Cycling Helmet,Sports,5,1701.84,2024-07-27,Central,Net Banking,64.0,5.0
+ORD10542,CUST1230,Sneakers,Clothing,1,1302.18,2024-05-23,West,Credit Card,54.0,5.0
+ORD10701,CUST1156,Puzzle Set,Toys,4,2212.66,2024-01-05,South,Net Banking,53.0,1.0
+ORD10117,CUST1257,T-Shirt,Clothing,3,1931.12,2024-05-22,West,Net Banking,59.0,4.0
+ORD10769,CUST1239,Mixer Grinder,Home & Kitchen,5,1868.68,2024-02-15,South,Net Banking,20.0,4.0
+ORD10628,CUST1102,Running Shoes,Sports,2,1547.13,2024-07-17,East,Cash on Delivery,50.0,4.0
+ORD10757,CUST1192,T-Shirt,Clothing,5,3254.83,2024-03-03,East,UPI,26.0,4.0
+ORD10984,CUST1181,Non-stick Pan,Home & Kitchen,2,1935.73,2024-09-22,WEST,Credit Card,37.0,5.0
+ORD10291,CUST1123,T-Shirt,Clothing,4,1246.98,2024-05-04,Central, Debit Card  ,63.0,2.0
+ORD11072,CUST1221,Smartphone,Electronics,4,30018.88,2024-05-02,North,Credit Card,58.0,4.0
+ORD10381,CUST1196,Face Cream,Beauty,4,362.81,2024-07-28,North,UPI,52.0,1.0
+ORD10742,CUST1225,Running Shoes,Sports,2,3869.22,2024-08-28,South,UPI,48.0,5.0
+ORD10971,CUST1131,Bed Sheet Set,Home & Kitchen,5,1656.25,2024-05-22,Central,Net Banking,20.0,3.0
+ORD10200,CUST1038,Yoga Mat,Sports,1,3143.71,2024-06-04,South,,38.0,3.0
+ORD10596,CUST1248,Shampoo,Beauty,1,2424.48,2024-03-11,East,Credit Card,46.0,4.0
+ORD11035,CUST1157,Comic Book,Books,4,187.33,2024-01-08,North,UPI,34.0,5.0
+ORD11170,CUST1243,Sunscreen,Beauty,4,1537.7,2024-05-22,Central,Debit Card,,4.0
+ORD10220,CUST1072,Smartphone,Electronics,5,37609.07,2024-08-31,East,Net Banking,42.0,4.0
+ORD10735,CUST1219,Smartwatch,Electronics,3,49506.7,2024-01-13,,Cash on Delivery,29.0,4.0
+ORD10939,CUST1016,Running Shoes,Sports,2,1804.95,2024-12-25,East,Debit Card,62.0,4.0
+ORD10505,CUST1016,Yoga Mat,Sports,4,4029.11,2024-11-25,West,Debit Card,58.0,3.0
+ORD10348,CUST1144,Face Cream,Beauty,5,412.0,2024-04-03,South,UPI,38.0,4.0
+ORD10986,CUST1165,Cookbook,Books,2,787.31,2024-01-04,South,UPI,62.0,5.0
+ORD10198,CUST1239,Wireless Earbuds,Electronics,3,47898.86,2024-11-15,East,Debit Card,29.0,3.0
+ORD10340,CUST1184,Puzzle Set,Toys,4,499.04,2024-01-31,South,Debit Card,34.0,4.0
+ORD10615,CUST1258,Yoga Mat,Sports,3,2269.13,2024-08-21,Central, Credit Card  ,55.0,4.0
+ORD10154,CUST1147,Yoga Mat,Sports,4,2240.17,2024-01-21,East,Credit Card,63.0,5.0
+ORD11137,CUST1066,Running Shoes,Sports,1,1284.05,2024-01-16,Central,Net Banking,52.0,3.0
+ORD10810,CUST1211,Cricket Bat,Sports,3,1310.67,2024-07-10,East,UPI,25.0,1.0
+ORD10077,CUST1062,Vacuum Cleaner,Home & Kitchen,5,566.17,2024-01-05,CENTRAL,Credit Card,26.0,5.0
+ORD10287,CUST1143,Yoga Mat,Sports,5,867.42,2024-07-27,North,UPI,45.0,3.0
+ORD10322,CUST1121,Sunscreen,Beauty,1,815.72,2024-11-24,West,Credit Card,62.0,5.0
+ORD10875,CUST1277,Face Cream,Beauty,4,384.44,2024-03-05,North,Debit Card,,5.0
+ORD10874,CUST1015,Dress,Clothing,1,3115.7,2024-07-13,North,Credit Card,56.0,4.0
+ORD11124,CUST1274,Laptop,Electronics,1,50458.85,2024-10-06,North,Cash on Delivery,39.0,5.0
+ORD10082,CUST1159,Non-stick Pan,Home & Kitchen,3,208.74,2024-01-13,East,Credit Card,58.0,5.0
+ORD10845,CUST1006,Jeans,Clothing,5,598.65,2024-06-24,East,Cash on Delivery,32.0,5.0
+ORD10464,CUST1228,Water Bottle,Home & Kitchen,2,2743.63,2024-12-28,South,UPI,21.0,3.0
+ORD10848,CUST1208,Smartphone,Electronics,4,30200.67,2024-11-16,South,Debit Card,44.0,5.0
+ORD10804,CUST1029,Bluetooth Speaker,Electronics,3,49532.73,2024-04-10,Central,Debit Card,33.0,
+ORD11083,CUST1219,Yoga Mat,Sports,3,800.21,2024-10-03,WEST,UPI,,5.0
+ORD10820,CUST1055,Cycling Helmet,Sports,4,4638.33,2024-06-26,Central,UPI,27.0,4.0
+ORD10333,CUST1268,Yoga Mat,Sports,1,1278.1,2024-07-10,Central,Credit Card,55.0,
+ORD10010,CUST1112,Jacket,Clothing,5,418.04,2024-05-05,South,Net Banking,61.0,4.0
+ORD10738,CUST1093,Lipstick,Beauty,1,2329.44,2024-03-06,West,Credit Card,37.0,2.0
+ORD10470,CUST1215,Vacuum Cleaner,Home & Kitchen,4,6159.95,2024-03-28,North,Net Banking,,4.0
+ORD10032,CUST1131,Bluetooth Speaker,Electronics,4,23511.19,2024-06-21,Central,Debit Card,45.0,4.0
+ORD10831,CUST1031,Cycling Helmet,Sports,3,3300.47,2024-12-04,Central,Debit Card,46.0,5.0
+ORD10413,CUST1252,T-Shirt,Clothing,1,3440.43,2024-05-09,Central,Credit Card,61.0,2.0
+ORD10580,CUST1196,Sneakers,Clothing,4,503.31,2024-08-21,Central,UPI,27.0,4.0
+ORD10382,CUST1264,Smartwatch,Electronics,4,29824.12,2024-05-08,South,UPI,49.0,5.0
+ORD10878,CUST1218,Building Blocks,Toys,2,1511.91,2024-12-19,East,Cash on Delivery,58.0,4.0
+ORD11054,CUST1198,Fiction Novel,Books,4,509.78,2024-06-13,North, Credit Card  ,41.0,3.0
+ORD11166,CUST1051,Dumbbell Set,Sports,4,4606.34,2024-08-23,West,Debit Card,,3.0
+ORD10898,CUST1274,Cookbook,Books,2,766.82,2024-01-14,East,Net Banking,60.0,3.0
+ORD11172,CUST1170,Water Bottle,Home & Kitchen,1,5780.52,2024-06-18,West,Net Banking,56.0,3.0
+ORD10378,CUST1119,Cycling Helmet,Sports,5,2608.32,2024-08-20,East,Credit Card,,4.0
+ORD10089,CUST1235,Wireless Earbuds,Electronics,4,26672.89,2024-03-04,Central,Credit Card,25.0,4.0
+ORD10841,CUST1175,Sneakers,Clothing,5,2469.79,2024-05-31,West,Credit Card,37.0,4.0
+ORD10601,CUST1076,Water Bottle,Home & Kitchen,1,560.81,2024-08-15,East,Cash on Delivery,64.0,2.0
+ORD10213,CUST1150,Action Figure,Toys,2,2531.93,2024-03-23,East,Debit Card,33.0,3.0
+ORD10332,CUST1205,Jeans,Clothing,2,3376.53,2024-12-26,South,Net Banking,49.0,5.0
+ORD10133,CUST1280,Perfume,Beauty,5,2480.75,2024-08-11,South,Debit Card,60.0,4.0
+ORD10346,CUST1125,Perfume,Beauty,4,1562.22,2024-01-15,East,Cash on Delivery,34.0,3.0
+ORD10915,CUST1103,Water Bottle,Home & Kitchen,5,632.83,2024-02-18,East,Debit Card,49.0,4.0
+ORD10007,CUST1051,Building Blocks,Toys,5,415.54,2024-07-05,East,Cash on Delivery,19.0,4.0
+ORD10934,CUST1249,Action Figure,Toys,3,2322.61,2024-08-07,West,Net Banking,44.0,2.0
+ORD10320,CUST1167,Non-stick Pan,Home & Kitchen,3,913.09,2024-07-08,North,Cash on Delivery,42.0,1.0
+ORD11075,CUST1072,Fiction Novel,Books,1,661.73,2024-12-24,West,Debit Card,41.0,5.0
+ORD10187,CUST1174,Remote Car,Toys,5,1034.55,2024-01-21,West,UPI,36.0,5.0
+ORD10634,CUST1229,Perfume,Beauty,91,2144.66,2024-01-09,North,Credit Card,40.0,4.0
+ORD10552,CUST1055,Cycling Helmet,Sports,2,2835.11,2024-09-05,West, Credit Card  ,,2.0
+ORD10304,CUST1070,Yoga Mat,Sports,2,4877.17,2024-11-29,North,Debit Card,45.0,4.0
+ORD10031,CUST1229,Bluetooth Speaker,Electronics,5,14520.72,2024-12-30,North,Cash on Delivery,34.0,5.0
+ORD10888,CUST1239,T-Shirt,Clothing,4,880.79,2024-01-16,North,Debit Card,45.0,4.0
+ORD10684,CUST1065,Self-Help Book,Books,2,407.34,2024-01-09,West,Net Banking,51.0,4.0
+ORD11097,CUST1074,Vacuum Cleaner,Home & Kitchen,1,5762.68,2024-05-29,Central,Net Banking,50.0,4.0
+ORD10240,CUST1256,Smartwatch,Electronics,5,16685.22,2024-08-04,East,Net Banking,24.0,5.0
+ORD10067,CUST1026,Cycling Helmet,Sports,1,3908.66,2024-07-08,South, Debit Card  ,60.0,3.0
+ORD10174,CUST1299,Cycling Helmet,Sports,3,1093.42,2024-09-29,East,Cash on Delivery,35.0,4.0
+ORD10766,CUST1070,Building Blocks,Toys,1,2393.02,2024-02-21,East,Credit Card,54.0,4.0
+ORD10190,CUST1027,Cycling Helmet,Sports,1,631.12,2024-02-22,,Net Banking,54.0,5.0
+ORD10245,CUST1074,Lipstick,Beauty,5,1453.52,2024-11-22,West,Credit Card,32.0,3.0
+ORD10056,CUST1110,Lipstick,Beauty,4,1680.71,2024-10-13,SOUTH,Credit Card,46.0,2.0
+ORD10630,CUST1183,Cookbook,Books,3,369.33,2024-06-17,West,Net Banking,,4.0
+ORD10583,CUST1118,Jeans,Clothing,4,3443.65,2024-08-22,East,Net Banking,27.0,4.0
+ORD11056,CUST1068,T-Shirt,Clothing,3,749.94,2024-01-16,West,UPI,36.0,2.0
+ORD10145,CUST1097,Wireless Earbuds,Electronics,2,29854.73,2024-05-04,West,Cash on Delivery,27.0,5.0
+ORD10090,CUST1094,Lipstick,Beauty,3,396.59,2024-02-15,West,Cash on Delivery,50.0,4.0
+ORD11178,CUST1273,Perfume,Beauty,3,438.36,2024-04-18,East,Cash on Delivery,24.0,
+ORD10392,CUST1044,Building Blocks,Toys,3,1428.22,2024-12-14,Central,Credit Card,50.0,4.0
+ORD11106,CUST1066,Laptop,Electronics,2,22837.23,2024-02-24,North, Credit Card  ,29.0,4.0
+ORD10682,CUST1158,Yoga Mat,Sports,4,3838.75,2024-04-23,North,UPI,19.0,3.0
+ORD10310,CUST1041,Comic Book,Books,5,481.38,2024-12-13,Central,UPI,23.0,4.0
+ORD10359,CUST1261,Smartphone,Electronics,5,40501.11,2024-01-10,Central,Cash on Delivery,25.0,5.0
+ORD10093,CUST1021,Lipstick,Beauty,2,1544.2,2024-01-25,Central,UPI,36.0,5.0
+ORD11018,CUST1198,Fiction Novel,Books,3,776.22,2024-06-02,North,Cash on Delivery,,5.0
+ORD11055,CUST1137,T-Shirt,Clothing,1,3263.46,2024-01-21,East,Credit Card,24.0,4.0
+ORD10376,CUST1230,Yoga Mat,Sports,5,410.85,2024-06-19,East,Cash on Delivery,50.0,2.0
+ORD10243,CUST1002,Puzzle Set,Toys,5,2180.71,2024-06-01,WEST,UPI,40.0,5.0
+ORD11109,CUST1156,Cricket Bat,Sports,1,4909.68,2024-07-20,North,Cash on Delivery,29.0,4.0
+ORD10087,CUST1261,Vacuum Cleaner,Home & Kitchen,3,3392.81,2024-10-07,West,Debit Card,32.0,4.0
+ORD10214,CUST1011,Wireless Earbuds,Electronics,5,19446.43,2024-02-28,North,Debit Card,58.0,5.0
+ORD10444,CUST1289,Board Game,Toys,2,455.99,2024-10-07,East,UPI,57.0,2.0
+ORD10173,CUST1223,Bluetooth Speaker,Electronics,4,58836.38,2024-12-19,,UPI,38.0,4.0
+ORD10306,CUST1254,Sneakers,Clothing,5,3100.43,2024-04-10,South,Net Banking,47.0,
+ORD10425,CUST1247,Dumbbell Set,Sports,5,1154.48,2024-06-13,East,Cash on Delivery,48.0,4.0
+ORD11071,CUST1119,Running Shoes,Sports,1,5458.65,2024-04-07,South,Debit Card,23.0,4.0
+ORD10118,CUST1165,Smartphone,Electronics,2,38235.08,2024-06-11,South,UPI,19.0,3.0
+ORD10119,CUST1255,Perfume,Beauty,2,1574.69,25/01/2024,Central,Net Banking,51.0,2.0
+ORD10975,CUST1175,Self-Help Book,Books,1,389.32,2024-06-30,Central,Cash on Delivery,31.0,3.0
+ORD10928,CUST1151,Jacket,Clothing,2,42291.97830880367,2024-09-06,South,UPI,28.0,4.0
+ORD10000,CUST1270,Action Figure,Toys,3,600.03,2024-05-10,Central,Debit Card,41.0,5.0
+ORD10394,CUST1091,Fiction Novel,Books,5,616.14,2024-02-16,Central,UPI,55.0,4.0
+ORD10401,CUST1224,Sunscreen,Beauty,1,1620.28,2024-08-02,CENTRAL,Net Banking,59.0,
+ORD10404,CUST1215,Puzzle Set,Toys,4,24142.150582118436,2024-02-28,North,,32.0,3.0
+ORD11199,CUST1104,Yoga Mat,Sports,1,4341.93,2024-08-03,SOUTH,Cash on Delivery,38.0,2.0
+ORD10907,CUST1248,Bed Sheet Set,Home & Kitchen,3,1775.74,2024-10-10,South,Net Banking,,5.0
+ORD10162,CUST1092,T-Shirt,Clothing,5,927.51,2024-10-28,North, UPI  ,37.0,2.0
+ORD10114,CUST1066,Self-Help Book,Books,4,646.38,2024-10-12,West,Cash on Delivery,53.0,5.0
+ORD10670,CUST1180,Board Game,Toys,5,561.3,30/05/2024,East,Debit Card,20.0,4.0
+ORD10150,CUST1031,Shampoo,Beauty,1,1719.61,2024-09-16,West,Debit Card,48.0,5.0
+ORD11103,CUST1283,Running Shoes,Sports,1,4578.4,2024-09-28,Central,Cash on Delivery,27.0,2.0
+ORD10835,CUST1030,Bluetooth Speaker,Electronics,3,55739.73,2024-12-15,SOUTH,Net Banking,21.0,5.0
+ORD10561,CUST1201,Running Shoes,Sports,2,5083.49,2024-07-12,Central,Debit Card,39.0,5.0
+ORD10368,CUST1150,Water Bottle,Home & Kitchen,3,3518.94,2024-12-22,North,Cash on Delivery,26.0,
+ORD10543,CUST1183,Bluetooth Speaker,Electronics,5,6897.74,2024-01-29,East,Cash on Delivery,,4.0
+ORD10477,CUST1090,Action Figure,Toys,1,1149.86,2024-04-14,South,Cash on Delivery,59.0,5.0
+ORD10683,CUST1145,Dumbbell Set,Sports,1,2610.8,2024-11-09,West,UPI,21.0,4.0
+ORD10532,CUST1054,Bluetooth Speaker,Electronics,3,37428.88,2024-07-23,West,Debit Card,41.0,1.0
+ORD10625,CUST1046,Face Cream,Beauty,5,211.8,2024-02-16,Central,UPI,39.0,4.0
+ORD10692,CUST1115,Board Game,Toys,4,1599.94,2024-01-18,North,Credit Card,55.0,4.0
+ORD10512,CUST1188,Face Cream,Beauty,3,39997.378846364605,2024-05-17,North,Credit Card,150.0,3.0
+ORD10853,CUST1013,Water Bottle,Home & Kitchen,4,5534.29,2024-09-02,Central,Debit Card,46.0,4.0
+ORD10072,CUST1269,Lipstick,Beauty,5,1900.9,2024-04-12,North,UPI,61.0,2.0
+ORD10856,CUST1006,Fiction Novel,Books,4,178.34,2024-11-15,South,Credit Card,45.0,5.0
+ORD10807,CUST1242,Dumbbell Set,Sports,4,2998.58,2024-10-22,South,UPI,57.0,5.0
+ORD10258,CUST1272,Wireless Earbuds,Electronics,2,15369.46,2024-08-16,North,Cash on Delivery,42.0,5.0
+ORD10624,CUST1060,Remote Car,Toys,3,2294.19,2024-11-29,West,UPI,27.0,3.0
+ORD10826,CUST1298,Perfume,Beauty,5,1373.24,2024-07-29,,UPI,47.0,3.0
+ORD10234,CUST1238,Dress,Clothing,1,3013.37,2024-01-20,Central,UPI,59.0,4.0
+ORD10135,CUST1100,Bed Sheet Set,Home & Kitchen,2,5832.15,2024-12-24,CENTRAL,Debit Card,55.0,3.0
+ORD10616,CUST1106,Shampoo,Beauty,3,1132.61,2024-04-07,Central,Credit Card,,5.0
+ORD10516,CUST1166,Shampoo,Beauty,2,1626.79,2024-12-02,West,Debit Card,38.0,4.0
+ORD10927,CUST1214,Vacuum Cleaner,Home & Kitchen,3,7283.43,2024-07-20,East,UPI,50.0,4.0
+ORD10836,CUST1097,Building Blocks,Toys,2,412.69,2024-04-26,Central,Net Banking,21.0,3.0
+ORD10842,CUST1240,Perfume,Beauty,1,309.63,2024-07-14,North,Credit Card,45.0,4.0
+ORD10802,CUST1090,Self-Help Book,Books,1,496.05,2024-05-07,East,UPI,,4.0
+ORD10851,CUST1214,Biography,Books,2,226.8,2024-11-29,South,UPI,42.0,4.0
+ORD10809,CUST1111,Shampoo,Beauty,5,1537.23,2024-09-28,South,Debit Card,57.0,
+ORD10592,CUST1189,T-Shirt,Clothing,5,943.64,2024-03-22,South,Net Banking,35.0,5.0
+ORD11087,CUST1041,Jacket,Clothing,5,1703.71,2024-09-26,CENTRAL,Cash on Delivery,43.0,5.0
+ORD10501,CUST1139,Bluetooth Speaker,Electronics,2,59813.25,2024-11-01,North,UPI,49.0,1.0
+ORD10538,CUST1086,Perfume,Beauty,3,1737.76,2024-01-04,South,UPI,54.0,2.0
+ORD10962,CUST1116,Bluetooth Speaker,Electronics,1,52763.81,2024-03-07,North,Cash on Delivery,47.0,4.0
+ORD10728,CUST1111,Cricket Bat,Sports,5,4451.61,2024-10-29,South, Net Banking  ,40.0,5.0
+ORD10581,CUST1190,Bluetooth Speaker,Electronics,3,55382.56,2024-06-27,West,UPI,27.0,5.0
+ORD10343,CUST1001,Shampoo,Beauty,2,1708.9,2024-02-27,East,Debit Card,23.0,4.0
+ORD10993,CUST1255,T-Shirt,Clothing,3,1038.62,2024-03-09,West,Credit Card,38.0,5.0
+ORD10906,CUST1021,Cricket Bat,Sports,3,4484.16,2024-03-13,Central,Cash on Delivery,25.0,5.0
+ORD10293,CUST1150,Shampoo,Beauty,5,188.17,2024-12-02,Central,Net Banking,,2.0
+ORD10364,CUST1160,Dress,Clothing,5,1212.66,2024-11-16,WEST,Debit Card,25.0,3.0
+ORD11084,CUST1157,Wireless Earbuds,Electronics,5,13329.58,2024-12-26,North,Net Banking,20.0,4.0
+ORD10659,CUST1106,Non-stick Pan,Home & Kitchen,4,5581.72,2024-05-25,West,Net Banking,63.0,3.0
+ORD10014,CUST1098,Wireless Earbuds,Electronics,3,43968.41,2024-04-13,West,UPI,42.0,5.0
+ORD10686,CUST1175,Cookbook,Books,1,804.15,2024-10-01,Central,Debit Card,32.0,
+ORD10086,CUST1156,Board Game,Toys,3,622.96,2024-04-01,Central,Net Banking,64.0,4.0
+ORD10370,CUST1255,Bluetooth Speaker,Electronics,3,13480.94,2024-01-04,South,Cash on Delivery,42.0,4.0
+ORD10165,CUST1249,Action Figure,Toys,155,2122.45,2024-11-19,North,Cash on Delivery,35.0,2.0
+ORD10131,CUST1267,Building Blocks,Toys,1,705.66,2024-08-11,East,UPI,42.0,5.0
+ORD10335,CUST1131,Remote Car,Toys,5,1253.96,2024-06-13,North,Net Banking,59.0,3.0
+ORD10059,CUST1179,Face Cream,Beauty,5,1709.31,2024-03-24,North,Credit Card,37.0,4.0
+ORD10709,CUST1254,Action Figure,Toys,2,234.1,2024-04-25,CENTRAL,Cash on Delivery,32.0,4.0
+ORD10948,CUST1120,Sunscreen,Beauty,2,1477.39,2024-08-29,East,UPI,43.0,2.0
+ORD10676,CUST1174,Wireless Earbuds,Electronics,3,18536.56,2024-01-16,CENTRAL,Cash on Delivery,37.0,1.0
+ORD10354,CUST1235,Lipstick,Beauty,2,934.1,2024-10-30,West,Debit Card,,5.0
+ORD10780,CUST1049,Dress,Clothing,4,2593.75,2024-02-04,SOUTH,Credit Card,,3.0
+ORD10424,CUST1293,T-Shirt,Clothing,5,1581.14,2024-05-06,East,Debit Card,20.0,5.0
+ORD10292,CUST1127,Jeans,Clothing,2,758.5,2024-08-04,North,Net Banking,53.0,4.0
+ORD10041,CUST1183,Dumbbell Set,Sports,1,5886.19,2024-08-27,East,UPI,64.0,2.0
+ORD11090,CUST1155,Face Cream,Beauty,2,2312.71,2024-07-04,Central,Credit Card,38.0,5.0
+ORD10329,CUST1077,Water Bottle,Home & Kitchen,3,5366.05,2024-02-28,North,Net Banking,18.0,4.0
+ORD10614,CUST1147,Wireless Earbuds,Electronics,1,25960.7,27/01/2024,Central,Net Banking,18.0,5.0
+ORD10429,CUST1187,Sneakers,Clothing,3,2529.62,25/05/2024,West,Debit Card,22.0,2.0
+ORD10079,CUST1122,Mixer Grinder,Home & Kitchen,4,6847.11,2024-08-13,West,UPI,22.0,1.0
+ORD10693,CUST1177,Sneakers,Clothing,5,72732.96028984587,2024-09-17,Central,Debit Card,41.0,4.0
+ORD10028,CUST1095,T-Shirt,Clothing,5,2475.5,2024-08-04,Central,UPI,36.0,4.0
+ORD10707,CUST1143,T-Shirt,Clothing,4,358.68,2024-04-17,North,Cash on Delivery,32.0,4.0
+ORD10892,CUST1152,Dress,Clothing,5,1937.78,2024-01-16,East,Net Banking,55.0,3.0
+ORD10963,CUST1245,Shampoo,Beauty,3,229.48,2024-05-13,South,Net Banking,32.0,5.0
+ORD10957,CUST1097,Dress,Clothing,1,889.22,2024-09-18,Central,Debit Card,22.0,5.0
+ORD10890,CUST1117,Cookbook,Books,2,679.13,2024-09-30,North,UPI,21.0,4.0
+ORD10254,CUST1037,Fiction Novel,Books,3,673.9,2024-12-30,NORTH,Credit Card,54.0,4.0
+ORD10160,CUST1173,Running Shoes,Sports,1,5704.22,2024-11-06,West,Cash on Delivery,21.0,4.0
+ORD10458,CUST1275,Shampoo,Beauty,3,827.19,2024-08-29,South,Credit Card,40.0,5.0
+ORD10383,CUST1026,Dumbbell Set,Sports,4,5247.48,2024-02-07,East,Credit Card,26.0,3.0
+ORD10313,CUST1024,Water Bottle,Home & Kitchen,2,2430.02,2024-06-08,North,Cash on Delivery,45.0,4.0
+ORD10084,CUST1218,Dumbbell Set,Sports,1,630.15,2024-06-23,Central,Cash on Delivery,53.0,5.0
+ORD10574,CUST1082,Face Cream,Beauty,1,580.52,2024-03-26,West,Cash on Delivery,21.0,5.0
+ORD10762,CUST1080,Laptop,Electronics,4,14530.78,2024-02-28,Central,Credit Card,34.0,2.0
+ORD10136,CUST1019,Yoga Mat,Sports,1,669.67,2024-09-10,South,,36.0,3.0
+ORD10111,CUST1241,T-Shirt,Clothing,5,2658.0,2024-06-08,EAST,Debit Card,26.0,4.0
+ORD10194,CUST1156,Water Bottle,Home & Kitchen,2,665.79,2024-11-07,West,Debit Card,,5.0
+ORD10852,CUST1125,Board Game,Toys,3,561.02,2024-05-04,Central,Cash on Delivery,37.0,5.0
+ORD10178,CUST1224,Wireless Earbuds,Electronics,3,19746.1,2024-01-22,Central,UPI,20.0,5.0
+ORD10555,CUST1171,Yoga Mat,Sports,4,5158.85,2024-02-02,West,Debit Card,20.0,
+ORD10723,CUST1040,Smartwatch,Electronics,4,29957.13,2024-05-15,Central,Cash on Delivery,30.0,
+ORD10859,CUST1113,Shampoo,Beauty,1,709.92,2024-04-05,South,Debit Card,49.0,4.0
+ORD10496,CUST1254,Dumbbell Set,Sports,4,4064.68,2024-08-17,North,Cash on Delivery,28.0,3.0
+ORD10920,CUST1003,Remote Car,Toys,2,2303.02,2024-11-13,EAST,Credit Card,60.0,4.0
+ORD10805,CUST1044,Puzzle Set,Toys,5,2904.22,2024-10-20,Central,Debit Card,56.0,4.0
+ORD10129,CUST1265,Lipstick,Beauty,5,1373.81,2024-08-13,East,Debit Card,32.0,2.0
+ORD10715,CUST1135,Jeans,Clothing,4,2655.46,2024-08-28,East,Debit Card,62.0,5.0
+ORD10337,CUST1105,Smartwatch,Electronics,1,45338.67,2024-01-18,Central,Credit Card,54.0,
+ORD10568,CUST1210,Sunscreen,Beauty,2,2299.92,2024-11-24,Central,Credit Card,59.0,3.0
+ORD10608,CUST1003,T-Shirt,Clothing,5,2332.5,2024-04-01,Central,Cash on Delivery,37.0,5.0
+ORD10124,CUST1172,Comic Book,Books,4,349.51,2024-02-03,West,Cash on Delivery,35.0,4.0
+ORD10195,CUST1016,Yoga Mat,Sports,3,5129.01,2024-12-25,West,Cash on Delivery,28.0,3.0
+ORD10226,CUST1201,Comic Book,Books,4,232.82,2024-10-09,South,Credit Card,38.0,5.0
+ORD10689,CUST1035,Smartphone,Electronics,3,22510.97,2024-12-04,Central,UPI,30.0,5.0
+ORD10268,CUST1090,Vacuum Cleaner,Home & Kitchen,2,4280.52,2024-07-18,East, Net Banking  ,22.0,2.0
+ORD10152,CUST1212,Dress,Clothing,2,3115.43,2024-06-11,West,Debit Card,58.0,5.0
+ORD10909,CUST1201,Smartwatch,Electronics,2,14257.49,2024-01-15,Central,UPI,22.0,5.0
+ORD10584,CUST1252,Wireless Earbuds,Electronics,5,31929.37,2024-07-18,Central,Net Banking,49.0,4.0
+ORD10967,CUST1256,Jacket,Clothing,1,2471.33,2024-05-24,West,Debit Card,50.0,3.0
+ORD10103,CUST1288,Smartwatch,Electronics,1,14117.0,2024-03-03,North,Credit Card,58.0,5.0
+ORD10593,CUST1088,Cricket Bat,Sports,3,1352.51,2024-12-04,Central,Cash on Delivery,38.0,5.0
+ORD11130,CUST1012,Cycling Helmet,Sports,4,4414.97,2024-03-18,North,Debit Card,19.0,
+ORD10786,CUST1091,Bed Sheet Set,Home & Kitchen,1,608.32,2024-06-01,East,Cash on Delivery,46.0,5.0
+ORD10719,CUST1230,Shampoo,Beauty,4,967.83,2024-04-04,North,Debit Card,37.0,5.0
+ORD10884,CUST1120,Remote Car,Toys,4,2109.24,2024-03-05,South,UPI,60.0,2.0
+ORD10776,CUST1209,Smartphone,Electronics,3,13495.72,2024-01-10,Central,Net Banking,20.0,4.0
+ORD11016,CUST1286,Laptop,Electronics,3,19931.69,2024-06-15,West,Cash on Delivery,23.0,4.0
+ORD10849,CUST1191,Puzzle Set,Toys,1,540.53,2024-01-24,East,Debit Card,54.0,5.0
+ORD10894,CUST1099,Water Bottle,Home & Kitchen,5,209.39,2024-11-25,East,Net Banking,53.0,4.0
+ORD10227,CUST1152,Dress,Clothing,5,3224.12,2024-04-06,North,Net Banking,26.0,2.0
+ORD11152,CUST1036,Lipstick,Beauty,2,1978.07,2024-03-08,West,Cash on Delivery,32.0,1.0
+ORD10301,CUST1010,Lipstick,Beauty,4,1037.92,2024-12-18,West,UPI,47.0,4.0
+ORD10854,CUST1154,Dress,Clothing,1,2053.98,2024-04-23,South, Credit Card  ,21.0,5.0
+ORD10275,CUST1283,Self-Help Book,Books,5,346.76,2024-03-11,WEST, UPI  ,56.0,5.0
+ORD10126,CUST1263,Non-stick Pan,Home & Kitchen,3,7137.25,2024-03-27,Central, Net Banking  ,25.0,2.0
+ORD10405,CUST1266,Smartphone,Electronics,1,45657.41,2024-06-26,East,UPI,29.0,3.0
+ORD10775,CUST1188,Remote Car,Toys,1,1630.22,2024-10-01,South,Credit Card,29.0,2.0
+ORD10821,CUST1160,Sunscreen,Beauty,2,951.15,2024-02-01,South,Credit Card,58.0,4.0
+ORD10711,CUST1133,Self-Help Book,Books,2,232.22,2024-03-15,South,UPI,19.0,5.0
+ORD10765,CUST1227,Face Cream,Beauty,4,2236.37,2024-10-16,CENTRAL,Cash on Delivery,44.0,4.0
+ORD10683,CUST1145,Dumbbell Set,Sports,1,2610.8,2024-11-09,West,UPI,21.0,4.0
+ORD10749,CUST1211,Vacuum Cleaner,Home & Kitchen,5,4173.97,2024-11-19,EAST,Credit Card,58.0,4.0
+ORD11155,CUST1232,Bluetooth Speaker,Electronics,4,54200.01,2024-11-17,West,Credit Card,64.0,2.0
+ORD10036,CUST1219,Cycling Helmet,Sports,5,2674.84,2024-10-12,South,UPI,62.0,3.0
+ORD10139,CUST1137,Cycling Helmet,Sports,2,3642.93,2024-02-04,South,UPI,22.0,5.0
+ORD10303,CUST1168,T-Shirt,Clothing,2,2225.78,2024-01-04,North,Cash on Delivery,60.0,5.0
+ORD10267,CUST1115,Sneakers,Clothing,5,2000.66,2024-10-03,North, Debit Card  ,22.0,4.0
+ORD10834,CUST1008,Self-Help Book,Books,4,223.59,2024-02-06,Central,Cash on Delivery,41.0,5.0
+ORD10533,CUST1186,Board Game,Toys,2,2476.82,2024-04-29,EAST,Net Banking,24.0,
+ORD10545,CUST1048,Action Figure,Toys,1,2462.23,2024-09-24,West,Net Banking,30.0,5.0
+ORD10212,CUST1167,Cookbook,Books,3,871.14,2024-03-20,East,UPI,,5.0
+ORD10896,CUST1200,Action Figure,Toys,5,2667.71,2024-12-15,East,Debit Card,55.0,3.0
+ORD10468,CUST1274,Mixer Grinder,Home & Kitchen,1,4114.2,2024-03-17,East,Credit Card,31.0,4.0
+ORD10198,CUST1239,Wireless Earbuds,Electronics,3,47898.86,2024-11-15,East, Debit Card  ,29.0,3.0
+ORD11057,CUST1166,Cycling Helmet,Sports,4,3275.94,2024-02-18,West,Cash on Delivery,43.0,4.0
+ORD10867,CUST1132,Mixer Grinder,Home & Kitchen,2,1566.36,2024-01-17,North,Credit Card,57.0,4.0
+ORD10672,CUST1132,Sneakers,Clothing,2,1585.29,2024-07-28,West,UPI,28.0,5.0
+ORD10916,CUST1299,Smartwatch,Electronics,1,59942.05,2024-04-27,Central,,20.0,3.0
+ORD10527,CUST1133,Laptop,Electronics,3,16119.25,2024-06-12,EAST,Debit Card,41.0,3.0
+ORD10675,CUST1029,Wireless Earbuds,Electronics,3,43712.23,2024-08-17,East,,33.0,4.0
+ORD11083,CUST1219,Yoga Mat,Sports,3,800.21,2024-10-03,West,UPI,,5.0
+ORD10814,CUST1130,Remote Car,Toys,4,2573.21,2024-07-04,Central,Credit Card,24.0,5.0
+ORD10241,CUST1257,Lipstick,Beauty,3,2343.89,2024-03-01,South,UPI,62.0,4.0
+ORD10342,CUST1060,Cricket Bat,Sports,2,5482.45,2024-11-22,West,Debit Card,63.0,5.0
+ORD10549,CUST1077,Bluetooth Speaker,Electronics,3,34283.34,2024-01-09,Central,Net Banking,31.0,4.0
+ORD10386,CUST1251,Laptop,Electronics,185,6681.83,2024-03-18,South,Net Banking,49.0,3.0
+ORD11134,CUST1132,Sunscreen,Beauty,5,474.12,2024-01-18,West,Debit Card,37.0,3.0
+ORD10966,CUST1140,Cricket Bat,Sports,1,2925.78,2024-08-01,SOUTH,Debit Card,23.0,5.0
+ORD10206,CUST1068,Cycling Helmet,Sports,5,3278.31,2024-03-25,Central,Cash on Delivery,20.0,5.0
+ORD10295,CUST1250,Sunscreen,Beauty,4,1576.77,2024-03-29,NORTH,Cash on Delivery,0.0,2.0
+ORD10695,CUST1190,Bluetooth Speaker,Electronics,2,21925.88,2024-05-01,West,UPI,21.0,5.0
+ORD10189,CUST1165,T-Shirt,Clothing,3,2372.68,2024-10-18,SOUTH,UPI,45.0,5.0
+ORD10073,CUST1292,Jacket,Clothing,3,2619.25,2024-07-28,North,Net Banking,59.0,5.0
+ORD10605,CUST1171,Cycling Helmet,Sports,5,1332.94,2024-06-03,NORTH,Cash on Delivery,51.0,5.0
+ORD10104,CUST1244,Fiction Novel,Books,5,844.26,2024-10-05,East,Net Banking,28.0,4.0
+ORD11012,CUST1054,Running Shoes,Sports,3,3268.01,2024-01-04,EAST,Credit Card,47.0,4.0
+ORD11034,CUST1223,Action Figure,Toys,2,870.43,2024-03-25,West,Debit Card,36.0,4.0
+ORD11033,CUST1046,Board Game,Toys,5,1293.44,2024-06-10,Central,Debit Card,19.0,5.0
+ORD10016,CUST1021,Bed Sheet Set,Home & Kitchen,5,3588.28,2024-11-12,East,Cash on Delivery,52.0,5.0
+ORD10439,CUST1100,Wireless Earbuds,Electronics,5,9817.61,2024-03-07,West, Cash on Delivery  ,,3.0
+ORD10091,CUST1001,Dress,Clothing,1,1422.01,2024-06-22,South,Debit Card,32.0,3.0
+ORD10088,CUST1144,Vacuum Cleaner,Home & Kitchen,5,6789.31,2024-11-11,South,UPI,37.0,5.0
+ORD11067,CUST1077,Perfume,Beauty,2,1973.87,2024-08-16,NORTH,UPI,38.0,
+ORD10908,CUST1284,Bed Sheet Set,Home & Kitchen,1,6730.86,2024-01-31,East,Net Banking,20.0,2.0
+ORD10450,CUST1232,T-Shirt,Clothing,3,3088.76,2024-07-24,North,Cash on Delivery,,5.0
+ORD10717,CUST1003,Vacuum Cleaner,Home & Kitchen,1,7249.38,2024-08-27,South,UPI,34.0,4.0
+ORD10102,CUST1128,Dumbbell Set,Sports,5,4247.97,2024-04-23,South,Credit Card,43.0,5.0
+ORD10238,CUST1039,Bed Sheet Set,Home & Kitchen,5,7281.14,2024-12-11,South,Credit Card,55.0,4.0
+ORD10068,CUST1281,Biography,Books,5,372.84,2024-04-20,Central,Credit Card,53.0,4.0
+ORD10942,CUST1130,Dumbbell Set,Sports,3,3466.46,2024-02-21,East,Net Banking,37.0,5.0
+ORD10246,CUST1208,Lipstick,Beauty,5,1215.91,2024-01-20,East,Cash on Delivery,43.0,4.0
+ORD10938,CUST1106,Smartwatch,Electronics,5,28484.33,2024-09-06,North,Credit Card,41.0,3.0
+ORD11101,CUST1276,Water Bottle,Home & Kitchen,1,4433.82,2024-08-25,,Cash on Delivery,62.0,4.0
+ORD10157,CUST1250,Face Cream,Beauty,4,1420.64,2024-10-12,,Credit Card,42.0,5.0
+ORD10479,CUST1187,Action Figure,Toys,2,2687.89,2024-12-09,South,Credit Card,36.0,
+ORD10838,CUST1115,Cycling Helmet,Sports,5,4680.88,2024-06-16,North,Net Banking,39.0,5.0
+ORD10645,CUST1277,Sunscreen,Beauty,2,2389.84,2024-05-17,East,Debit Card,31.0,5.0
+ORD10005,CUST1260,Mixer Grinder,Home & Kitchen,2,6932.21,2024-08-03,Central,UPI,61.0,5.0
+ORD11108,CUST1123,Puzzle Set,Toys,4,2775.91,2024-04-29,South,Net Banking,63.0,1.0
+ORD10871,CUST1127,Sunscreen,Beauty,5,310.63,2024-05-16,SOUTH,UPI,48.0,3.0
+ORD10965,CUST1097,Laptop,Electronics,3,58025.84,2024-04-09,East,Debit Card,53.0,4.0
+ORD10018,CUST1127,Laptop,Electronics,2,34072.87,2024-05-06,East,Debit Card,19.0,4.0
+ORD10838,CUST1115,Cycling Helmet,Sports,5,4680.88,2024-06-16,North,Net Banking,39.0,5.0
+ORD10121,CUST1004,Bed Sheet Set,Home & Kitchen,3,3979.89,2024-04-08,Central,Credit Card,45.0,4.0
+ORD10946,CUST1293,Non-stick Pan,Home & Kitchen,4,7592.42,2024-08-13,North,Cash on Delivery,-5.0,3.0
+ORD10661,CUST1127,T-Shirt,Clothing,61,1196.43,2024-11-29,CENTRAL,Credit Card,21.0,4.0
+ORD11125,CUST1011,Shampoo,Beauty,5,2259.61,2024-07-19,EAST,Debit Card,53.0,5.0
+ORD10274,CUST1144,Dress,Clothing,3,1721.17,2024-11-19,East,Cash on Delivery,33.0,1.0
+ORD10433,CUST1065,Yoga Mat,Sports,1,4722.43,2024-08-13,Central,Debit Card,31.0,5.0
+ORD10811,CUST1102,Puzzle Set,Toys,2,1375.08,2024-04-26,North, Debit Card  ,25.0,5.0
+ORD11144,CUST1289,Running Shoes,Sports,4,924.71,2024-03-29,East,UPI,28.0,4.0
+ORD11156,CUST1034,Self-Help Book,Books,4,818.34,2024-12-08,West,Cash on Delivery,55.0,5.0
+ORD10181,CUST1172,Cycling Helmet,Sports,2,4185.97,2024-12-23,West,Debit Card,19.0,5.0
+ORD10184,CUST1204,Perfume,Beauty,3,-1629.46,2024-07-22,North,Credit Card,48.0,3.0
+ORD10406,CUST1175,T-Shirt,Clothing,2,840.0,2024-02-25,East,Cash on Delivery,42.0,4.0
+ORD10865,CUST1177,Face Cream,Beauty,5,854.36,2024-08-12,East,Debit Card,52.0,3.0
+ORD10520,CUST1001,Self-Help Book,Books,1,180.44,2024-02-26,South,Cash on Delivery,34.0,1.0
+ORD11003,CUST1112,Biography,Books,5,591.52,2024-01-15,Central,Credit Card,34.0,3.0
+ORD10380,CUST1275,Jeans,Clothing,1,1124.42,2024-09-07,North,Cash on Delivery,57.0,3.0
+ORD10427,CUST1224,T-Shirt,Clothing,1,3091.66,2024-10-04,Central,Credit Card,64.0,2.0
+ORD10078,CUST1060,T-Shirt,Clothing,3,2726.36,2024-03-29,North,Cash on Delivery,31.0,5.0
+ORD11009,CUST1208,Comic Book,Books,1,427.47,2024-08-15,East,Cash on Delivery,35.0,4.0
+ORD10537,CUST1084,Mixer Grinder,Home & Kitchen,4,2480.84,2024-08-08,North,Cash on Delivery,42.0,3.0
+ORD10607,CUST1038,Non-stick Pan,Home & Kitchen,5,3970.46,2024-04-28,CENTRAL,Net Banking,23.0,2.0
+ORD11085,CUST1138,Cycling Helmet,Sports,4,3374.73,2024-10-08,West,Net Banking,61.0,5.0
+ORD11114,CUST1101,Building Blocks,Toys,1,1687.92,2024-04-01,West, Debit Card  ,52.0,5.0
+ORD11073,CUST1226,Jacket,Clothing,1,903.62,2024-02-24,West,UPI,38.0,2.0
+ORD10958,CUST1174,Water Bottle,Home & Kitchen,5,5581.93,2024-01-15,North,Debit Card,39.0,3.0
+ORD10559,CUST1205,Fiction Novel,Books,1,765.55,23/05/2024,South,Net Banking,53.0,2.0
+ORD10846,CUST1127,Face Cream,Beauty,5,2011.71,2024-07-07,North,Credit Card,19.0,5.0
+ORD10690,CUST1227,Sunscreen,Beauty,2,206.34,2024-10-02,,Net Banking,,
+ORD11189,CUST1234,Action Figure,Toys,1,2307.48,2024-04-13,North,Cash on Delivery,60.0,5.0
+ORD11142,CUST1190,Board Game,Toys,2,1016.69,2024-09-02,North,Credit Card,58.0,5.0
+ORD10436,CUST1014,Puzzle Set,Toys,3,1349.4,2024-11-01,East,Debit Card,28.0,4.0
+ORD10490,CUST1104,Dress,Clothing,1,1329.4,2024-06-11,South,UPI,58.0,5.0
+ORD10831,CUST1031,Cycling Helmet,Sports,3,3300.47,2024-12-04,Central,Debit Card,46.0,5.0
+ORD11123,CUST1061,Remote Car,Toys,2,1391.74,2024-03-19,North,Credit Card,33.0,5.0
+ORD10069,CUST1243,Bed Sheet Set,Home & Kitchen,3,1406.44,2024-05-08,North,,60.0,4.0
+ORD10808,CUST1052,Mixer Grinder,Home & Kitchen,3,4716.77,2024-02-28,East,Credit Card,31.0,2.0
+ORD10011,CUST1202,Perfume,Beauty,3,2068.61,2024-07-19,West,UPI,23.0,5.0
+ORD10144,CUST1160,Yoga Mat,Sports,2,4197.4,2024-01-28,South,UPI,58.0,5.0
+ORD10917,CUST1154,Lipstick,Beauty,3,1997.8,2024-09-01,North,Net Banking,48.0,2.0
+ORD10639,CUST1200,Puzzle Set,Toys,3,386.9,2024-03-08,Central,Credit Card,47.0,3.0
+ORD10176,CUST1004,Cookbook,Books,1,861.83,2024-11-03,South,Cash on Delivery,55.0,4.0
+ORD10994,CUST1112,Puzzle Set,Toys,2,267.31,2024-08-02,North,Debit Card,55.0,4.0
+ORD10440,CUST1134,Sneakers,Clothing,4,1071.41,2024-10-06,South, UPI  ,39.0,3.0
+ORD10521,CUST1270,Lipstick,Beauty,1,1689.03,28/03/2024,North,Cash on Delivery,34.0,4.0
+ORD11004,CUST1059,Remote Car,Toys,5,884.23,2024-12-17,Central,Cash on Delivery,19.0,4.0
+ORD10143,CUST1153,Board Game,Toys,4,735.33,2024-10-31,East,UPI,42.0,
+ORD10753,CUST1254,Jacket,Clothing,5,1248.81,2024-12-21,West,UPI,63.0,5.0
+ORD10519,CUST1047,Face Cream,Beauty,1,1308.04,2024-08-21,East, Credit Card  ,36.0,4.0
+ORD10822,CUST1182,Puzzle Set,Toys,2,2439.98,2024-04-22,South,Cash on Delivery,40.0,1.0
+ORD10428,CUST1068,Cycling Helmet,Sports,1,810.0,2024-09-12,West,Credit Card,57.0,5.0
+ORD10612,CUST1081,Dumbbell Set,Sports,3,4886.46,2024-01-15,East,UPI,45.0,1.0
+ORD11032,CUST1084,Action Figure,Toys,4,881.39,2024-05-04,South,UPI,33.0,4.0
+ORD10156,CUST1083,Bed Sheet Set,Home & Kitchen,1,7361.0,2024-10-01,North,Cash on Delivery,37.0,5.0
+ORD10539,CUST1267,Bluetooth Speaker,Electronics,3,55312.45,2024-01-10,West,UPI,45.0,5.0
+ORD10461,CUST1236,Wireless Earbuds,Electronics,2,42800.14,21/08/2024,North, Net Banking  ,47.0,4.0
+ORD10576,CUST1092,Jeans,Clothing,1,753.9,2024-04-04,South,Cash on Delivery,39.0,4.0
+ORD10255,CUST1187,Fiction Novel,Books,2,706.2,2024-04-29,West,Net Banking,47.0,5.0
+ORD10979,CUST1157,Vacuum Cleaner,Home & Kitchen,5,2672.71,2024-06-25,Central,Net Banking,53.0,5.0
+ORD11006,CUST1067,Comic Book,Books,5,465.1,2024-06-27,EAST,Cash on Delivery,30.0,5.0
+ORD10560,CUST1270,T-Shirt,Clothing,4,1886.09,2024-08-10,South,Net Banking,61.0,4.0
+ORD10208,CUST1148,Board Game,Toys,1,952.77,2024-01-10,North,Credit Card,21.0,5.0
+ORD10910,CUST1288,Board Game,Toys,2,509.98,2024-08-04,North,Cash on Delivery,,2.0
+ORD10001,CUST1191,Lipstick,Beauty,4,1587.85,2024-07-06,East,Cash on Delivery,20.0,5.0
+ORD10269,CUST1055,Comic Book,Books,3,-704.15,17/04/2024,West,Debit Card,30.0,4.0
+ORD10265,CUST1286,Smartwatch,Electronics,5,27632.8,2024-01-10,EAST,UPI,41.0,5.0
+ORD10914,CUST1128,Fiction Novel,Books,5,193.53,2024-07-02,East,Net Banking,55.0,2.0
+ORD10230,CUST1010,Dress,Clothing,3,2698.05,2024-07-13,SOUTH,Debit Card,18.0,
+ORD10135,CUST1100,Bed Sheet Set,Home & Kitchen,2,5832.15,2024-12-24,Central,Debit Card,55.0,3.0
+ORD10314,CUST1005,Face Cream,Beauty,5,22465.12049282119,2024-11-14,West,Net Banking,64.0,4.0
+ORD10864,CUST1017,Sneakers,Clothing,4,661.18,2024-10-24,North,Cash on Delivery,64.0,5.0
+ORD11066,CUST1063,Action Figure,Toys,1,2394.95,2024-11-14,Central,Net Banking,48.0,5.0
+ORD10873,CUST1295,Yoga Mat,Sports,194,1302.12,2024-11-19,Central,Credit Card,19.0,5.0
+ORD11094,CUST1005,Wireless Earbuds,Electronics,2,50332.17,2024-05-21,Central,Debit Card,36.0,4.0
+ORD10398,CUST1217,Laptop,Electronics,5,45348.42,2024-05-23,Central,UPI,64.0,5.0
+ORD11117,CUST1263,Fiction Novel,Books,3,333.61,2024-01-03,South,Credit Card,,4.0
+ORD10045,CUST1238,Puzzle Set,Toys,4,256.2,2024-09-29,South,Cash on Delivery,42.0,5.0
+ORD10161,CUST1193,Cookbook,Books,2,818.61,2024-09-18,South,UPI,25.0,3.0
+ORD10991,CUST1242,Bed Sheet Set,Home & Kitchen,4,6330.8,2024-07-30,SOUTH,Net Banking,44.0,5.0
+ORD10727,CUST1012,Building Blocks,Toys,2,2960.26,2024-06-03,East,UPI,60.0,3.0
+ORD10629,CUST1006,Cycling Helmet,Sports,3,5817.72,14/10/2024,Central,Net Banking,23.0,5.0
+ORD10288,CUST1180,Action Figure,Toys,2,2898.7,13/07/2024,West,UPI,59.0,5.0
+ORD11059,CUST1262,Smartwatch,Electronics,5,48192.99,2024-11-15,South,Net Banking,58.0,5.0
+ORD11197,CUST1136,Board Game,Toys,3,1878.49,2024-09-22,West,Debit Card,58.0,4.0
+ORD10575,CUST1104,Water Bottle,Home & Kitchen,2,3703.16,2024-05-04,North,Debit Card,51.0,5.0
+ORD10850,CUST1294,Dumbbell Set,Sports,3,2750.33,2024-08-16,,Debit Card,61.0,2.0
+ORD10911,CUST1144,Biography,Books,5,263.05,2024-11-04,West,Cash on Delivery,41.0,5.0
+ORD11110,CUST1284,Smartwatch,Electronics,4,13366.19,2024-07-13,,UPI,31.0,4.0
+ORD10932,CUST1082,Lipstick,Beauty,4,539.64,2024-05-31,North,Debit Card,38.0,
+ORD11100,CUST1049,Smartphone,Electronics,2,47782.84,2024-05-11,West,Debit Card,31.0,4.0
+ORD10247,CUST1292,Self-Help Book,Books,1,416.19,2024-10-22,SOUTH,Credit Card,37.0,5.0
+ORD10476,CUST1137,Cookbook,Books,3,511.72,2024-09-09,South,Debit Card,19.0,4.0
+ORD10085,CUST1006,Cycling Helmet,Sports,5,4691.32,2024-10-11,West,Credit Card,52.0,4.0
+ORD10469,CUST1093,Puzzle Set,Toys,3,1869.9,2024-12-05,EAST,Credit Card,51.0,2.0
+ORD10225,CUST1184,Non-stick Pan,Home & Kitchen,5,638.17,2024-08-29,North,Credit Card,55.0,3.0
+ORD10774,CUST1014,Bluetooth Speaker,Electronics,4,3747.9,2024-05-14,South,Debit Card,19.0,5.0
+ORD10331,CUST1186,Cycling Helmet,Sports,1,4343.52,09/09/2024,Central,Credit Card,41.0,3.0
+ORD10233,CUST1085,Bluetooth Speaker,Electronics,1,29878.04,2024-05-18,Central,Credit Card,57.0,1.0
+ORD10588,CUST1053,Sneakers,Clothing,5,2436.98,2024-08-31,West,Credit Card,43.0,2.0
+ORD10475,CUST1207,Board Game,Toys,5,1066.23,2024-06-13,North,Debit Card,56.0,4.0
+ORD10599,CUST1169,Board Game,Toys,5,204.44,2024-07-05,North,Cash on Delivery,61.0,4.0
+ORD10421,CUST1246,Jacket,Clothing,1,1675.5,2024-05-08,East,Cash on Delivery,46.0,5.0
+ORD10182,CUST1289,Action Figure,Toys,3,832.88,2024-08-20,Central,Net Banking,38.0,3.0
+ORD10988,CUST1297,Wireless Earbuds,Electronics,3,50144.8,2024-07-29,Central,,57.0,4.0
+ORD11000,CUST1096,Remote Car,Toys,5,943.33,2024-05-16,East,Debit Card,,5.0
+ORD10049,CUST1274,Dress,Clothing,4,1075.71,2024-12-21,Central,UPI,20.0,2.0
+ORD11149,CUST1050,Lipstick,Beauty,3,2227.17,2024-09-01,North,Credit Card,48.0,3.0
+ORD11029,CUST1111,Cookbook,Books,1,250.1,2024-03-30,Central,Net Banking,61.0,5.0
+ORD10529,CUST1259,Water Bottle,Home & Kitchen,1,7125.41,2024-02-28,West,Credit Card,20.0,
+ORD10486,CUST1129,Lipstick,Beauty,2,1060.92,2024-11-25,Central,Debit Card,36.0,4.0
+ORD10497,CUST1051,Face Cream,Beauty,1,1260.55,2024-03-01,North,Net Banking,32.0,4.0
+ORD10106,CUST1264,Lipstick,Beauty,3,405.96,2024-10-30,Central,Cash on Delivery,53.0,4.0
+ORD10443,CUST1052,Running Shoes,Sports,2,3168.12,2024-09-06,West,UPI,28.0,4.0
+ORD10646,CUST1244,Building Blocks,Toys,2,2277.13,2024-03-20,South,Net Banking,61.0,1.0
+ORD11036,CUST1010,Wireless Earbuds,Electronics,1,5179.55,2024-05-29,Central,Cash on Delivery,28.0,4.0
+ORD10726,CUST1014,Shampoo,Beauty,2,1415.67,2024-08-19,West,UPI,64.0,5.0
+ORD10190,CUST1027,Cycling Helmet,Sports,1,631.12,2024-02-22,,Net Banking,54.0,5.0
+ORD10282,CUST1282,Lipstick,Beauty,4,2070.67,2024-07-26,West,Cash on Delivery,46.0,4.0
+ORD10029,CUST1232,Cycling Helmet,Sports,3,5718.46,2024-04-08,West,Credit Card,38.0,5.0
+ORD10169,CUST1194,Jacket,Clothing,4,2729.92,2024-06-15,South,Cash on Delivery,54.0,5.0
+ORD11001,CUST1132,Sunscreen,Beauty,5,1239.17,2024-08-21,East,Net Banking,36.0,5.0
+ORD10100,CUST1292,T-Shirt,Clothing,4,2348.01,2024-01-12,South,Cash on Delivery,41.0,5.0
+ORD10197,CUST1121,Board Game,Toys,5,1484.07,2024-01-03,Central,Cash on Delivery,62.0,1.0
+ORD10495,CUST1250,Bluetooth Speaker,Electronics,2,15712.3,2024-06-25,East,Credit Card,50.0,5.0
+ORD10647,CUST1208,Smartphone,Electronics,3,31599.83,2024-12-18,North,Net Banking,40.0,5.0
+ORD10987,CUST1008,Perfume,Beauty,4,324.18,2024-12-21,North,Cash on Delivery,58.0,5.0
+ORD10044,CUST1252,Wireless Earbuds,Electronics,4,13746.94,2024-01-14,East,UPI,24.0,5.0
+ORD10710,CUST1283,Dumbbell Set,Sports,2,2506.64,2024-07-20,Central,Net Banking,58.0,3.0
+ORD10373,CUST1048,Remote Car,Toys,3,1441.98,2024-07-13,North,Debit Card,29.0,
+ORD10678,CUST1064,Remote Car,Toys,3,729.25,2024-01-10,CENTRAL,Debit Card,34.0,3.0
+ORD10566,CUST1181,Lipstick,Beauty,1,2005.94,2024-09-14,West,UPI,24.0,2.0
+ORD10847,CUST1031,Fiction Novel,Books,3,890.19,2024-10-07,West,UPI,18.0,5.0
+ORD10460,CUST1189,Jacket,Clothing,2,2290.43,2024-11-15,East,Debit Card,60.0,4.0
+ORD10039,CUST1249,Dumbbell Set,Sports,2,4953.4,2024-04-21,Central,Net Banking,31.0,5.0
+ORD10434,CUST1030,Remote Car,Toys,3,2842.55,2024-12-12,North,UPI,49.0,1.0
+ORD10973,CUST1134,Lipstick,Beauty,2,201.59,2024-07-14,WEST,Net Banking,33.0,4.0
+ORD11007,CUST1077,Wireless Earbuds,Electronics,5,44504.28,2024-06-19,East,Net Banking,60.0,4.0
+ORD10456,CUST1078,Dress,Clothing,1,3134.95,2024-04-25,East,Debit Card,55.0,4.0
+ORD10260,CUST1179,Building Blocks,Toys,2,2989.92,2024-02-13,East,UPI,51.0,3.0
+ORD10035,CUST1155,Perfume,Beauty,5,332.68,10/07/2024,East,Credit Card,26.0,4.0
+ORD10827,CUST1051,Bluetooth Speaker,Electronics,3,7874.84,2024-03-03,Central,Cash on Delivery,44.0,5.0
+ORD10309,CUST1133,Dress,Clothing,2,2215.4,2024-04-28,North,Credit Card,62.0,5.0
+ORD10276,CUST1285,Laptop,Electronics,2,19917.31,2024-12-15,SOUTH,Net Banking,63.0,2.0
+ORD10636,CUST1060,Wireless Earbuds,Electronics,4,27461.34,2024-09-06,North,Cash on Delivery,60.0,4.0
+ORD10654,CUST1187,Mixer Grinder,Home & Kitchen,3,1543.12,2024-01-28,East,Credit Card,54.0,4.0
+ORD10622,CUST1043,Building Blocks,Toys,5,2839.29,2024-06-20,West,UPI,41.0,4.0
+ORD10844,CUST1099,Action Figure,Toys,5,1151.2,2024-08-25,South,Debit Card,59.0,5.0
+ORD10393,CUST1273,Board Game,Toys,5,816.92,2024-01-16,East,Debit Card,45.0,4.0
+ORD10107,CUST1020,Remote Car,Toys,3,2816.42,2024-10-01,South,Net Banking,21.0,3.0
+ORD10349,CUST1151,Board Game,Toys,2,2327.51,2024-08-10,West,Debit Card,37.0,4.0
+ORD10524,CUST1131,Laptop,Electronics,5,11353.77,2024-12-21,East, Net Banking  ,19.0,4.0
+ORD10784,CUST1021,T-Shirt,Clothing,3,2438.75,2024-11-21,NORTH,Net Banking,29.0,4.0
+ORD10047,CUST1228,Jeans,Clothing,1,625.7,2024-04-04,North,UPI,48.0,4.0
+ORD10203,CUST1115,Biography,Books,2,261.13,2024-03-08,Central, UPI  ,38.0,4.0
+ORD10021,CUST1107,Biography,Books,5,674.63,2024-05-03,South,UPI,34.0,4.0
+ORD10402,CUST1282,Yoga Mat,Sports,2,5787.58,2024-03-07,Central,Debit Card,23.0,5.0
+ORD11107,CUST1007,Perfume,Beauty,2,1005.26,2024-05-24,West,Net Banking,45.0,4.0
+ORD11154,CUST1016,Running Shoes,Sports,1,4812.79,2024-09-20,South,Credit Card,,4.0
+ORD10989,CUST1164,Mixer Grinder,Home & Kitchen,3,2428.71,2024-10-01,East,Net Banking,46.0,4.0
+ORD10741,CUST1290,T-Shirt,Clothing,2,3058.67,2024-09-03,Central,Credit Card,35.0,4.0
+ORD11147,CUST1020,Mixer Grinder,Home & Kitchen,2,1323.36,2024-08-08,Central,Debit Card,49.0,5.0
+ORD10033,CUST1000,Running Shoes,Sports,3,1928.56,2024-02-13,CENTRAL, Net Banking  ,64.0,5.0
+ORD10787,CUST1148,Smartphone,Electronics,4,12818.34,2024-12-06,Central,,21.0,3.0
+ORD10923,CUST1132,Board Game,Toys,5,2441.94,2024-03-29,West,Debit Card,45.0,5.0
+ORD11043,CUST1139,Running Shoes,Sports,5,2274.48,2024-07-08,North,Credit Card,57.0,5.0
+ORD11185,CUST1299,Face Cream,Beauty,4,1733.19,2024-03-25,Central,UPI,20.0,5.0
+ORD10579,CUST1111,Cricket Bat,Sports,2,464.37,2024-03-01,West,UPI,51.0,5.0
+ORD10481,CUST1190,Remote Car,Toys,1,2736.12,2024-01-14,West,Cash on Delivery,32.0,3.0
+ORD10931,CUST1259,Building Blocks,Toys,3,1769.46,2024-06-18,Central,Debit Card,57.0,5.0
+ORD10356,CUST1261,Puzzle Set,Toys,4,663.4,2024-01-23,Central,Net Banking,26.0,5.0
+ORD10759,CUST1173,Dumbbell Set,Sports,5,4253.62,2024-02-12,NORTH,Debit Card,46.0,4.0
+ORD10092,CUST1122,Action Figure,Toys,1,2444.84,2024-11-13,East,UPI,37.0,4.0
+ORD11175,CUST1087,Remote Car,Toys,2,1191.12,2024-02-07,East,Cash on Delivery,46.0,1.0
+ORD10803,CUST1204,Vacuum Cleaner,Home & Kitchen,5,2914.95,2024-07-27,Central,Credit Card,42.0,
+ORD10745,CUST1161,Water Bottle,Home & Kitchen,3,2886.54,2024-05-15,East,UPI,42.0,5.0
+ORD10279,CUST1124,Jacket,Clothing,5,2048.67,2024-07-24,South,Credit Card,63.0,4.0
+ORD10764,CUST1256,Jacket,Clothing,1,607.99,2024-12-12,North,Debit Card,42.0,5.0
+ORD10604,CUST1271,Dumbbell Set,Sports,4,4159.51,2024-01-29,Central,Net Banking,26.0,4.0
+ORD10480,CUST1124,Mixer Grinder,Home & Kitchen,2,777.78,10/02/2024,West,Credit Card,44.0,5.0
+ORD10400,CUST1030,Dumbbell Set,Sports,2,4612.89,2024-02-06,North,Net Banking,33.0,4.0
+ORD10257,CUST1126,Biography,Books,1,713.76,2024-10-02,West,Net Banking,34.0,3.0
+ORD10944,CUST1067,Mixer Grinder,Home & Kitchen,3,6830.31,2024-10-16,North,Credit Card,46.0,4.0
+ORD11096,CUST1033,Face Cream,Beauty,5,1295.69,2024-07-03,North,Debit Card,36.0,5.0
+ORD11161,CUST1012,Laptop,Electronics,2,6339.81,2024-03-09,South,Net Banking,51.0,5.0
+ORD10494,CUST1087,Jacket,Clothing,3,457.92,2024-05-21,Central,Cash on Delivery,32.0,4.0
+ORD10772,CUST1280,Non-stick Pan,Home & Kitchen,3,7601.14,2024-04-15,South,Cash on Delivery,,
+ORD10550,CUST1111,Lipstick,Beauty,5,1107.35,2024-01-22,Central,Debit Card,57.0,2.0
+ORD10201,CUST1054,Dumbbell Set,Sports,3,5399.46,2024-09-03,East,,18.0,1.0
+ORD10312,CUST1277,Smartphone,Electronics,1,39265.97,2024-07-06,South,Credit Card,53.0,4.0
+ORD10290,CUST1241,Fiction Novel,Books,3,-458.53,2024-01-10,North,Debit Card,37.0,4.0
+ORD10763,CUST1145,T-Shirt,Clothing,4,518.71,2024-08-07,West,Credit Card,21.0,3.0
+ORD11136,CUST1133,Biography,Books,5,809.49,2024-02-24,NORTH,UPI,62.0,1.0
+ORD10949,CUST1119,Bluetooth Speaker,Electronics,2,6931.44,2024-01-04,South, Net Banking  ,60.0,1.0
+ORD10183,CUST1280,Mixer Grinder,Home & Kitchen,1,3740.79,2024-06-26,West,Cash on Delivery,41.0,
+ORD11176,CUST1013,Jacket,Clothing,119,979.43,2024-01-29,WEST,UPI,38.0,2.0
+ORD11068,CUST1220,Building Blocks,Toys,2,1474.74,2024-06-30,East,Cash on Delivery,50.0,5.0
+ORD11030,CUST1215,Vacuum Cleaner,Home & Kitchen,5,3749.7,2024-07-29,East,Debit Card,60.0,4.0
+ORD10250,CUST1051,Jeans,Clothing,5,3452.97,2024-07-10,Central,Cash on Delivery,27.0,3.0
+ORD10823,CUST1192,Remote Car,Toys,2,434.31,2024-01-08,Central,Debit Card,49.0,3.0
+ORD11099,CUST1160,Action Figure,Toys,2,2672.27,2024-06-06,East,UPI,32.0,4.0
+ORD10940,CUST1091,Jeans,Clothing,2,2002.78,2024-05-12,East,UPI,30.0,5.0
+ORD10391,CUST1183,Sunscreen,Beauty,2,879.05,2024-01-20,North,Debit Card,33.0,4.0
+ORD11092,CUST1239,Wireless Earbuds,Electronics,2,26908.82,2024-05-11,North,Cash on Delivery,42.0,3.0
+ORD11191,CUST1269,Face Cream,Beauty,1,2313.8,2024-08-13,Central,UPI,61.0,5.0
+ORD10904,CUST1222,Bluetooth Speaker,Electronics,2,15969.66,2024-07-07,East,Credit Card,46.0,4.0
+ORD10730,CUST1212,Running Shoes,Sports,5,5821.54,2024-10-07,East, Cash on Delivery  ,59.0,3.0
+ORD10554,CUST1268,Shampoo,Beauty,5,1631.81,2024-06-21,Central,Debit Card,19.0,5.0
+ORD10366,CUST1281,Board Game,Toys,2,2016.31,2024-11-25,West,Net Banking,58.0,3.0
+ORD10345,CUST1033,Board Game,Toys,1,1137.41,2024-09-26,West,Debit Card,24.0,5.0
+ORD10535,CUST1160,Remote Car,Toys,1,1145.61,2024-02-11,West,Credit Card,59.0,5.0
+ORD10664,CUST1067,Laptop,Electronics,5,21966.91,2024-01-27,WEST,Debit Card,44.0,5.0
+ORD10919,CUST1298,Cycling Helmet,Sports,5,5327.33,2024-10-13,Central,Credit Card,37.0,5.0
+ORD10211,CUST1270,Wireless Earbuds,Electronics,4,47493.03,2024-09-26,South,Net Banking,21.0,4.0
+ORD10502,CUST1280,Wireless Earbuds,Electronics,3,52877.77,2024-01-14,North,Debit Card,42.0,5.0
+ORD10537,CUST1084,Mixer Grinder,Home & Kitchen,4,2480.84,2024-08-08,North,Cash on Delivery,42.0,3.0
+ORD11006,CUST1067,Comic Book,Books,5,465.1,2024-06-27,East,Cash on Delivery,30.0,5.0
+ORD10175,CUST1274,Smartphone,Electronics,5,44252.85,2024-12-19,East,Net Banking,64.0,5.0
